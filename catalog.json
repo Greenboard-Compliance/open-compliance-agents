@@ -3,52 +3,32 @@
   "count": 70,
   "categories": [
     {
-      "slug": "marketing_review",
-      "label": "Marketing Review"
-    },
-    {
-      "slug": "recordkeeping",
-      "label": "Recordkeeping"
+      "slug": "employee_monitoring",
+      "label": "Employee Monitoring"
     },
     {
       "slug": "trade_compliance",
       "label": "Trade Compliance"
     },
     {
-      "slug": "policy_testing",
-      "label": "Policy Testing"
+      "slug": "marketing_review",
+      "label": "Marketing Review"
     },
     {
       "slug": "regulatory_filings",
       "label": "Regulatory Filings"
     },
     {
-      "slug": "employee_monitoring",
-      "label": "Employee Monitoring"
+      "slug": "recordkeeping",
+      "label": "Recordkeeping"
     },
     {
-      "slug": "gifts_and_hospitality",
-      "label": "Gifts & Hospitality"
-    },
-    {
-      "slug": "conflicts_of_interest",
-      "label": "Conflicts of Interest"
+      "slug": "policy_testing",
+      "label": "Policy Testing"
     },
     {
       "slug": "vendor_risk",
       "label": "Vendor Risk"
-    },
-    {
-      "slug": "client_due_diligence",
-      "label": "Client Due Diligence"
-    },
-    {
-      "slug": "aml_monitoring",
-      "label": "AML Monitoring"
-    },
-    {
-      "slug": "data_analysis",
-      "label": "Data Analysis"
     }
   ],
   "cadences": [
@@ -71,8 +51,8 @@
     {
       "slug": "admin-workflow-on-time-completion-report",
       "title": "Admin workflow on-time completion report",
-      "category": "Data Analysis",
-      "categorySlug": "data_analysis",
+      "category": "Policy Testing",
+      "categorySlug": "policy_testing",
       "summary": "Audits completed and still-open admin and compliance workflow tasks from the past 90 days against their due dates, excluding cancelled or test items. Flags late completions, overdue tasks, and bottlenecks by assignee and workflow type, and compiles a per-assignee on-time completion scorecard.",
       "cadence": "Quarterly",
       "inputs": [
@@ -182,8 +162,8 @@
     {
       "slug": "annual-household-review-tracker",
       "title": "Annual household review tracker",
-      "category": "Client Due Diligence",
-      "categorySlug": "client_due_diligence",
+      "category": "Recordkeeping",
+      "categorySlug": "recordkeeping",
       "summary": "Tracks client household review records, compliance calendar dates, and advisory agreement documents in the compliance library to measure time since the last annual suitability or IPS review. Flags households overdue past 12 months, coming due within 60 days, or missing documented sign-off, and drafts advisor reminders.",
       "cadence": "Monthly",
       "inputs": [
@@ -406,8 +386,8 @@
     {
       "slug": "board-compliance-committee-pack",
       "title": "Board and Compliance Committee pack",
-      "category": "Data Analysis",
-      "categorySlug": "data_analysis",
+      "category": "Policy Testing",
+      "categorySlug": "policy_testing",
       "summary": "Aggregates compliance KPIs over the past 90 days across communications surveillance, attestations, marketing review, personal trading, complaints, workflows, and vendor risk. Highlights material risk trends, overdue items, and unresolved exceptions in an archive-ready Board and Compliance Committee briefing pack.",
       "cadence": "Monthly or quarterly",
       "inputs": [
@@ -479,8 +459,8 @@
     {
       "slug": "client-death-or-incapacity-notices",
       "title": "Client death or incapacity notices",
-      "category": "Client Due Diligence",
-      "categorySlug": "client_due_diligence",
+      "category": "Recordkeeping",
+      "categorySlug": "recordkeeping",
       "summary": "Scans archived inbound emails and texts from the past 7 days for death, probate, executor, hospice, diminished capacity, or Power of Attorney notices while filtering out unrelated condolences. Flags potential client death or FINRA Rule 2165 incapacity events and prepares an operations checklist and draft acknowledgment.",
       "cadence": "Daily",
       "inputs": [
@@ -699,8 +679,8 @@
     {
       "slug": "custodial-account-to-advisor-mapping",
       "title": "Custodial account to advisor mapping",
-      "category": "Data Analysis",
-      "categorySlug": "data_analysis",
+      "category": "Trade Compliance",
+      "categorySlug": "trade_compliance",
       "summary": "Reconciles custodial rep codes on incoming client accounts against the active advisor directory and rep-code crosswalk. Flags unknown, shared/split, or terminated-advisor rep codes, uses household context to propose clean advisor mappings, and queues exceptions for operations review.",
       "cadence": "Daily",
       "inputs": [
@@ -736,8 +716,8 @@
     {
       "slug": "custodial-account-to-household-mapping",
       "title": "Custodial account to household mapping",
-      "category": "Data Analysis",
-      "categorySlug": "data_analysis",
+      "category": "Trade Compliance",
+      "categorySlug": "trade_compliance",
       "summary": "Compares unmapped custodial accounts against the client household directory by normalizing street addresses, tax identifiers, and account or trust titles. Scores high- and medium-confidence household matches, flags potential multi-household collisions, and splits results into approval and manual-investigation queues.",
       "cadence": "Daily",
       "inputs": [
@@ -957,8 +937,8 @@
     {
       "slug": "gifts-and-entertainment-limit-tracker",
       "title": "Gifts and entertainment limit tracker",
-      "category": "Gifts & Hospitality",
-      "categorySlug": "gifts_and_hospitality",
+      "category": "Employee Monitoring",
+      "categorySlug": "employee_monitoring",
       "summary": "Aggregates each employee’s year-to-date gifts and entertainment submissions across normalized counterparty names and compares pending and approved totals against firm limits and the $100 FINRA Rule 3220 annual gift cap. Flags over-limit requests and employees at or above 80% of cap with draft review decisions.",
       "cadence": "On submission + weekly",
       "inputs": [
@@ -1363,8 +1343,8 @@
     {
       "slug": "pay-to-play-rule-206-4-5-monitor",
       "title": "Pay-to-Play (Rule 206(4)-5) monitor",
-      "category": "Conflicts of Interest",
-      "categorySlug": "conflicts_of_interest",
+      "category": "Employee Monitoring",
+      "categorySlug": "employee_monitoring",
       "summary": "Aggregates employee political contribution disclosures by covered associate, candidate, and election cycle across the past two years against SEC Rule 206(4)-5 $150/$350 de minimis limits and new-hire look-back rules. Flags contributions exceeding caps or near limits and highlights any within the 60-day refund cure window.",
       "cadence": "Weekly",
       "inputs": [
@@ -1546,8 +1526,8 @@
     {
       "slug": "political-contribution-receipts-email",
       "title": "Political contribution receipts in email",
-      "category": "Conflicts of Interest",
-      "categorySlug": "conflicts_of_interest",
+      "category": "Employee Monitoring",
+      "categorySlug": "employee_monitoring",
       "summary": "Scans archived employee emails from the past 14 days for campaign and PAC donation receipts (such as ActBlue, WinRed, or Anedot) while filtering out fundraising solicitations, and reconciles amounts and dates against political contribution preclearances and disclosures. Flags unmatched or recurring donations.",
       "cadence": "Daily",
       "inputs": [
@@ -2177,8 +2157,8 @@
     {
       "slug": "undisclosed-obas-email",
       "title": "Undisclosed OBAs in email",
-      "category": "Conflicts of Interest",
-      "categorySlug": "conflicts_of_interest",
+      "category": "Employee Monitoring",
+      "categorySlug": "employee_monitoring",
       "summary": "Scans archived employee emails from the past 14 days for outside business activity signals—including entity formations, board seats, consulting, speaking royalties, and secondary email signatures—and reconciles them against approved OBA disclosures. Flags unmatched activities and drafts pre-filled OBA forms and inquiries.",
       "cadence": "Weekly",
       "inputs": [
@@ -2288,8 +2268,8 @@
     {
       "slug": "unreported-gifts-in-email",
       "title": "Unreported gifts in email",
-      "category": "Gifts & Hospitality",
-      "categorySlug": "gifts_and_hospitality",
+      "category": "Employee Monitoring",
+      "categorySlug": "employee_monitoring",
       "summary": "Scans archived employee emails from the past 14 days for gift deliveries, event tickets, hosted dinners, outings, and wholesaler hospitality, and matches extracted details against submitted G&E disclosures within a 14-day window. Flags unmatched items and drafts reminders requesting disclosure or confirmation of decline.",
       "cadence": "Daily",
       "inputs": [
@@ -2587,8 +2567,8 @@
     {
       "slug": "wire-fraud-signals",
       "title": "Wire fraud signals",
-      "category": "AML Monitoring",
-      "categorySlug": "aml_monitoring",
+      "category": "Trade Compliance",
+      "categorySlug": "trade_compliance",
       "summary": "Screens archived inbound emails and texts from the past 7 days for wire, ACH, or banking-instruction changes alongside spoofing indicators such as display-name mismatches, look-alike domains, free-webmail switches, and urgency or secrecy cues. Flags Critical and High signals with a mandatory callback checklist.",
       "cadence": "Daily",
       "inputs": [

@@ -1,7 +1,7 @@
 ---
 title: Wire fraud signals
 slug: wire-fraud-signals
-category: AML Monitoring
+category: Trade Compliance
 summary: "Screens archived inbound emails and texts from the past 7 days for wire, ACH, or banking-instruction changes alongside spoofing indicators such as display-name mismatches, look-alike domains, free-webmail switches, and urgency or secrecy cues. Flags Critical and High signals with a mandatory callback checklist."
 inputs:
   - "Daily inbound emails and text messages mentioning wires, ACH, distributions, banking details, or urgent transfers"

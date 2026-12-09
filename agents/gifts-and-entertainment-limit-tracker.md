@@ -1,7 +1,7 @@
 ---
 title: Gifts and entertainment limit tracker
 slug: gifts-and-entertainment-limit-tracker
-category: "Gifts & Hospitality"
+category: Employee Monitoring
 summary: "Aggregates each employee’s year-to-date gifts and entertainment submissions across normalized counterparty names and compares pending and approved totals against firm limits and the $100 FINRA Rule 3220 annual gift cap. Flags over-limit requests and employees at or above 80% of cap with draft review decisions."
 inputs:
   - "Year-to-date approved and pending G&E ledger (employee, giver/recipient counterparty, category Gift vs. Entertainment, date, dollar amount)"

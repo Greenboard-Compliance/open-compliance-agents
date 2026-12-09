@@ -1,7 +1,7 @@
 ---
 title: Board and Compliance Committee pack
 slug: board-compliance-committee-pack
-category: Data Analysis
+category: Policy Testing
 summary: "Aggregates compliance KPIs over the past 90 days across communications surveillance, attestations, marketing review, personal trading, complaints, workflows, and vendor risk. Highlights material risk trends, overdue items, and unresolved exceptions in an archive-ready Board and Compliance Committee briefing pack."
 inputs:
   - "Period summary metrics or exports across compliance modules (communications flags, marketing volume/turnaround, attestations, personal trading exceptions, complaints, vendor risks, regulatory changes, open tasks)"

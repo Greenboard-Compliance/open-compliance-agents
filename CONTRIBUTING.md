@@ -10,7 +10,7 @@ Every agent lives at `agents/<slug>.md`, where `<slug>` is lowercase words joine
 
 - `title` — Plain-language name with no `"Agent"` suffix (max 60 characters)
 - `slug` — Matches the filename (`<slug>.md`)
-- `category` — One of the library's 12 compliance categories
+- `category` — One of the library's 7 compliance categories
 - `summary` — 2–3 sentences describing what records or sources the agent checks, what counts as a finding, and what it flags or drafts for review (100–450 characters; no leading cadence boilerplate and no tool/upload instructions)
 - `inputs` — Bullet list of what the user provides or connects
 - `outputs` — Bullet list of what the agent produces
