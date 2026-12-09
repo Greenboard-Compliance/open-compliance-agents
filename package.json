@@ -1,0 +1,14 @@
+{
+  "name": "open-compliance-agents",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Open-source SEC and FINRA compliance AI agent definitions and portable prompts.",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
