@@ -1,8 +1,8 @@
 ---
 title: Custodial account to advisor mapping
 slug: custodial-account-to-advisor-mapping
-category: Data quality
-summary: Daily agent that reconciles custodial rep codes on incoming accounts against your advisor directory to propose clean rep-to-account mappings and flag orphaned or split rep codes.
+category: Data Analysis
+summary: "Reconciles custodial rep codes on incoming client accounts against the active advisor directory and rep-code crosswalk. Flags unknown, shared/split, or terminated-advisor rep codes, uses household context to propose clean advisor mappings, and queues exceptions for operations review."
 inputs:
   - "Daily unmapped custodial account feed (custodian, masked account ID, account title, custodial rep code / master account #, branch code)"
   - "Your firm’s advisor directory (advisor name, CRD #, custodial rep IDs/codes across Schwab/Fidelity/Pershing, team/split codes, active status)"

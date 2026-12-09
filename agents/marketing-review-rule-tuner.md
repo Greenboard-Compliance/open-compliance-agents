@@ -1,8 +1,8 @@
 ---
 title: Marketing review rule tuner
 slug: marketing-review-rule-tuner
-category: "Marketing & advertising"
-summary: Weekly agent that analyzes reviewer overrides and comments on marketing pieces and proposes concrete updates to your marketing review rules and checklists.
+category: Marketing Review
+summary: "Analyzes marketing review decisions, reviewer overrides, and manual reviewer comments from the past 30 days against the firm’s marketing review policy and checklist. Flags noisy checks with dismissal rates above 80% and recurring manual catches lacking coverage, and proposes cited rule updates for approval."
 inputs:
   - "Your last 90 days of marketing review decisions, reviewer edits, and override comments"
   - "Your current marketing review rules, AI review prompts, or compliance checklist"

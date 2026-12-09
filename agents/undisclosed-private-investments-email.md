@@ -1,8 +1,8 @@
 ---
 title: Undisclosed private investments in email
 slug: undisclosed-private-investments-email
-category: Personal trading
-summary: "Daily agent that scans employee emails for subscription documents, capital calls, K-1s, and LP updates and reconciles them against disclosed private investments."
+category: Trade Compliance
+summary: "Scans archived employee emails from the past 14 days for private investment signals such as subscription booklets, capital calls, Schedule K-1s, SPVs, SAFEs, or fund portal notices and reconciles them against disclosed holdings. Flags unmatched private securities and drafts pre-filled disclosure forms and inquiries."
 inputs:
   - "Daily archived employee emails (headers, subjects, body snippets, attachment filenames)"
   - Each employee’s disclosed private investments / private securities transactions register

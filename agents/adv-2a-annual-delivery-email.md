@@ -1,8 +1,8 @@
 ---
 title: Form ADV Part 2A annual delivery check
 slug: adv-2a-annual-delivery-email
-category: Regulatory filings
-summary: Annual agent that checks archived outbound emails to verify whether Form ADV Part 2A (or a Summary of Material Changes) was delivered to every client within 120 days of fiscal year end.
+category: Regulatory Filings
+summary: "Checks archived outbound emails and compliance library delivery records from the past 120 days after fiscal year end for Form ADV Part 2A or Summary of Material Changes distribution. Flags bounced deliveries, missing confirmations, or unconsented e-deliveries and drafts catch-up delivery emails for review."
 inputs:
   - "Active retail and institutional client roster (client name, household ID, primary email address(es), onboarding date, delivery preference email vs. paper)"
   - "Archived outbound emails from fiscal year end through the 120-day deadline (e.g., Jan 1 – Apr 30), including attachments/subject lines"

@@ -1,8 +1,8 @@
 ---
 title: Exempt account tag alerts
 slug: exempt-account-tag-alerts
-category: Personal trading
-summary: "Event-driven agent that flags whenever a user or admin tags a personal account as exempt from reporting, checks the stated reason against Rule 204A-1 criteria, and prepares a compliance verification check."
+category: Trade Compliance
+summary: "Reviews personal brokerage accounts tagged as exempt from reporting against SEC Rule 204A-1(b)(3) non-control criteria and firm Code of Ethics rules. Flags self-tagged accounts, missing discretionary management letters, or insufficient justifications, and drafts a compliance verification request."
 inputs:
   - "Account exemption event (employee name, brokerage, masked account ID, exemption tag/reason, supporting documentation attached, who applied the tag, timestamp)"
   - Your firm’s Code of Ethics exemption policy (strict criteria for non-control / fully discretionary managed accounts under SEC Rule 204A-1(b)(3))

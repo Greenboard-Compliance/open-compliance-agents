@@ -1,8 +1,8 @@
 ---
 title: Unlogged customer complaints
 slug: unlogged-customer-complaints
-category: Communications surveillance
-summary: Daily agent that scans inbound and outbound client emails and texts for expressions of dissatisfaction that read as regulatory complaints and reconciles them against your complaint log.
+category: Recordkeeping
+summary: "Scans archived inbound and outbound client emails and texts from the past 7 days for allegations of fee disputes, execution errors, misrepresentation, reimbursement demands, or legal threats, and reconciles hits against the complaint log. Flags unlogged potential complaints ranked by severity with draft log entries."
 inputs:
   - "Daily archived client emails, texts, and chat messages"
   - Your firm’s current customer complaint log

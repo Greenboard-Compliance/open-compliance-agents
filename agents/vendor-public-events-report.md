@@ -1,8 +1,8 @@
 ---
 title: Vendor public events report
 slug: vendor-public-events-report
-category: Vendor management
-summary: "Weekly agent that scans public news, regulatory actions, court filings, and breach disclosures for your firm’s critical vendors and flags risk events for review."
+category: Vendor Risk
+summary: "Scans public news, regulatory actions, court filings, and breach disclosures over the past 7 days for the firm’s critical vendors across security, legal, ownership, outage, leadership, and financial-distress risks while filtering out name collisions. Ranks material events by vendor tier and drafts reassessment tasks."
 inputs:
   - "Your vendor inventory list with vendor legal names, product/service names, criticality tiers, and owners"
   - "Recent news, regulatory enforcement feeds, court filings, or breach disclosure sources (or web search access)"

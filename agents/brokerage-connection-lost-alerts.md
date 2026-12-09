@@ -1,8 +1,8 @@
 ---
 title: Brokerage connection lost alerts
 slug: brokerage-connection-lost-alerts
-category: Personal trading
-summary: "Daily agent that detects employee brokerage account connections that broke or stopped syncing holdings and trades, and drafts relink instructions for the employee and compliance."
+category: Trade Compliance
+summary: "Checks employee brokerage account feeds for disconnected, errored, expired-credential, or stale connections with no sync in more than 7 days relative to Rule 204A-1 reporting deadlines. Groups broken accounts by employee and drafts consolidated relink instructions or account-closure checks for approval."
 inputs:
   - "Daily brokerage feed health export (employee name/email, custodian/brokerage name, masked account ID, connection status, last successful sync date, error reason)"
   - Your firm’s Code of Ethics brokerage-monitoring policy (grace period before manual statements are required)

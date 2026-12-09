@@ -1,8 +1,8 @@
 ---
 title: Content review turnaround report
 slug: content-review-turnaround-report
-category: "Marketing & advertising"
-summary: "Monthly agent that measures marketing review turnaround times from submission to final decision by reviewer, content type, and stage to surface bottlenecks."
+category: Marketing Review
+summary: "Measures marketing review timestamps from the past 30 days from submission through first review, revision rounds, and final decision against a default 5-business-day SLA (or the firm’s stated SLA). Flags SLA breaches, outlier tickets, and stage bottlenecks by reviewer and content type in a turnaround scorecard."
 inputs:
   - "Prior month’s marketing review tickets with submission timestamps, first-response timestamps, revision cycles, and final disposition timestamps"
   - "Reviewer assignments, content types (social, deck, email, video, web), and firm SLA targets"

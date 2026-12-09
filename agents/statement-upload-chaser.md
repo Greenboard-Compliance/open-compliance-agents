@@ -1,8 +1,8 @@
 ---
 title: Statement upload chaser
 slug: statement-upload-chaser
-category: Personal trading
-summary: Monthly agent that identifies manually monitored employee brokerage accounts missing this period’s statement and drafts escalating reminder tasks.
+category: Trade Compliance
+summary: "Reconciles manually monitored employee brokerage accounts against uploaded statements for the most recent completed reporting period, verifying period accuracy and prior late history. Flags missing statements by urgency tier and drafts personalized employee reminders and manager escalations listing masked accounts."
 inputs:
   - "Inventory of manually reported / non-automated employee brokerage accounts (employee, manager, custodian, masked account, reporting cadence)"
   - Statements uploaded or received for the target statement period

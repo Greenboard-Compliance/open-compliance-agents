@@ -1,8 +1,8 @@
 ---
 title: Pre-exam self-audit
 slug: pre-exam-self-audit
-category: "Reporting & exams"
-summary: "On-request agent that simulates an SEC or FINRA examiner walkthrough across your exam-period logs, filings, and controls to surface findings, missing evidence, and suggested fixes before regulators arrive."
+category: Policy Testing
+summary: "Simulates an SEC or FINRA examination walkthrough across the past 12 months of policies, filings, marketing approvals, communications archives, personal trading, complaints, workflows, and vendor diligence. Distinguishes substantive compliance gaps from missing documentation and produces a prioritized remediation memo."
 inputs:
   - "Exam period scope (e.g., past 12–24 months) and firm profile (RIA, BD, private fund, retail/HNW)"
   - "Available compliance records and summaries (policy reviews, Form ADV/CRS, marketing approvals, complaint log, Rule 204A-1 trading/attestation logs, off-channel/archive reviews, vendor diligence, fee/billing test results, custody checks)"

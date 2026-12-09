@@ -1,8 +1,8 @@
 ---
 title: Workflows with no owner
 slug: workflows-with-no-owner
-category: "Workflows & tasks"
-summary: Weekly agent that finds active compliance workflows and recurring tasks with no assignee or assigned to a deactivated/terminated user and proposes replacement owners.
+category: Employee Monitoring
+summary: "Checks active compliance workflows and recurring tasks against the active employee roster across primary owners, fallback assignees, and escalation reviewers. Flags blank owners, deactivated or terminated assignees, and extended leaves, and proposes qualified replacement owners based on domain and licensing."
 inputs:
   - "Active compliance workflows and scheduled task definitions (workflow ID, name, category, owner/assignee, reviewers, status)"
   - "Current active employee / compliance team roster (name, email, role, employment status Active/Terminated/Leave)"

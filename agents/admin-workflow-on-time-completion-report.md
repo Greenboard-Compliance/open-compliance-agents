@@ -1,8 +1,8 @@
 ---
 title: Admin workflow on-time completion report
 slug: admin-workflow-on-time-completion-report
-category: "Workflows & tasks"
-summary: Quarterly agent that measures on-time completion rates for admin- and compliance-owned workflow tasks by assignee and lists every late or overdue item.
+category: Data Analysis
+summary: "Audits completed and still-open admin and compliance workflow tasks from the past 90 days against their due dates, excluding cancelled or test items. Flags late completions, overdue tasks, and bottlenecks by assignee and workflow type, and compiles a per-assignee on-time completion scorecard."
 inputs:
   - "Quarterly export of admin- and compliance-owned workflow tasks (task ID, workflow name, assignee, due date, completed date, current status)"
   - "Period boundaries (e.g., Q1/Q2/Q3/Q4 start and end dates)"

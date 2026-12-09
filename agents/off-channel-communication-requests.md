@@ -1,8 +1,8 @@
 ---
 title: Off-channel communication requests
 slug: off-channel-communication-requests
-category: Communications surveillance
-summary: "Weekly agent that scans archived emails, chats, and texts for requests to move business conversations to unapproved platforms like personal text, WhatsApp, or Signal."
+category: Recordkeeping
+summary: "Scans archived emails, chats, and texts from the past 14 days for language requesting to move business conversations to unapproved channels such as personal text, WhatsApp, Signal, or personal email. Filters out non-business mentions, classifies who initiated each switch, and outputs cited alerts with coaching notices."
 inputs:
   - "Weekly archived communications (email, corporate chat, archived SMS/WhatsApp, meeting transcripts)"
   - Your firm’s approved vs. prohibited communications channels policy

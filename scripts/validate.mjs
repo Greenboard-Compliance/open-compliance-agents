@@ -1,78 +1,34 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { serializeCatalog } from './build-catalog.mjs';
+import {
+  SUMMARY_MAX_LENGTH,
+  SUMMARY_MIN_LENGTH,
+  TITLE_MAX_LENGTH,
+  VALID_CADENCE_SET,
+  VALID_CATEGORIES,
+  loadAgentFiles,
+  splitSections,
+} from './schema.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const AGENTS_DIR = path.join(ROOT, 'agents');
+const CATALOG_PATH = path.join(ROOT, 'catalog.json');
 
-const REQUIRED_FIELDS = ['title', 'slug', 'category', 'summary', 'version', 'license', 'updated'];
+const REQUIRED_STRING_FIELDS = ['title', 'slug', 'category', 'summary', 'cadence', 'version', 'license', 'updated'];
 const REQUIRED_SECTIONS = ['what it does', 'before you start', 'how it works', 'prompt', 'faq'];
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 const FORBIDDEN_PATTERNS = [
   /placeholder copy/i,
-  /greenboardgo/i
+  /greenboardgo/i,
 ];
 
-function unquote(v) {
-  return v.replace(/^(['"])(.*)\1$/, '$2');
-}
+const CADENCE_LEAD_RE = /^(?:daily|weekly|monthly|quarterly|annual|annually|event-driven|real-time|on-request|submission-triggered)\s+(?:or\s+\S+\s+)?agent\b/i;
 
-function parseFrontmatter(source) {
-  const text = source.replace(/^﻿/, '').replace(/\r\n/g, '\n');
-  const match = /^---\n([\s\S]*?)\n---\n?/.exec(text);
-  if (!match) return { data: {}, body: text };
-  const data = {};
-  let listKey = null;
-  for (const line of match[1].split('\n')) {
-    if (!line.trim() || line.trim().startsWith('#')) continue;
-    const item = /^\s+-\s+(.*)$/.exec(line);
-    if (item && listKey) {
-      data[listKey].push(unquote(item[1].trim()));
-      continue;
-    }
-    const pair = /^([A-Za-z_][\w-]*):(?:\s+(.*))?$/.exec(line);
-    if (!pair) continue;
-    const [, key, value] = pair;
-    if (value === undefined || value.trim() === '') {
-      data[key] = [];
-      listKey = key;
-    } else {
-      const trimmed = value.trim();
-      if (trimmed === 'true') data[key] = true;
-      else if (trimmed === 'false') data[key] = false;
-      else if (trimmed.startsWith('[') && trimmed.endsWith(']')) {
-        const inner = trimmed.slice(1, -1).trim();
-        data[key] = inner ? inner.split(',').map((s) => unquote(s.trim())).filter(Boolean) : [];
-      } else {
-        data[key] = unquote(trimmed);
-      }
-      listKey = null;
-    }
-  }
-  return { data, body: text.slice(match[0].length) };
-}
-
-function splitSections(body, level = 2) {
-  const marker = `${'#'.repeat(level)} `;
-  const sections = [];
-  let current = null;
-  let fenced = false;
-  for (const line of body.split('\n')) {
-    if (line.trimStart().startsWith('```')) fenced = !fenced;
-    if (!fenced && line.startsWith(marker)) {
-      if (current) sections.push({ heading: current.heading, content: current.lines.join('\n').trim() });
-      current = { heading: line.slice(marker.length).trim(), lines: [] };
-      continue;
-    }
-    current?.lines.push(line);
-  }
-  if (current) sections.push({ heading: current.heading, content: current.lines.join('\n').trim() });
-  return sections;
-}
-
-const files = fs.readdirSync(AGENTS_DIR).filter((f) => f.endsWith('.md')).sort();
-if (!files.length) {
+const entries = loadAgentFiles(AGENTS_DIR);
+if (!entries.length) {
   console.error('No agent markdown files found in agents/');
   process.exit(1);
 }
@@ -80,15 +36,17 @@ if (!files.length) {
 const slugs = new Set();
 const errors = [];
 
-for (const file of files) {
-  const raw = fs.readFileSync(path.join(AGENTS_DIR, file), 'utf8');
-  const { data, body } = parseFrontmatter(raw);
+for (const { file, raw, data, body } of entries) {
   const fileErrors = [];
 
-  for (const field of REQUIRED_FIELDS) {
+  for (const field of REQUIRED_STRING_FIELDS) {
     if (typeof data[field] !== 'string' || !data[field].trim()) {
       fileErrors.push(`missing "${field}"`);
     }
+  }
+
+  if (typeof data.title === 'string' && data.title.length > TITLE_MAX_LENGTH) {
+    fileErrors.push(`title exceeds ${TITLE_MAX_LENGTH} chars (${data.title.length})`);
   }
 
   if (typeof data.slug === 'string') {
@@ -96,6 +54,29 @@ for (const file of files) {
     if (`${data.slug}.md` !== file) fileErrors.push(`filename "${file}" does not match slug "${data.slug}"`);
     if (slugs.has(data.slug)) fileErrors.push(`duplicate slug "${data.slug}"`);
     slugs.add(data.slug);
+  }
+
+  if (typeof data.category === 'string' && !VALID_CATEGORIES.has(data.category)) {
+    fileErrors.push(`invalid category "${data.category}"`);
+  }
+
+  if (typeof data.cadence === 'string' && !VALID_CADENCE_SET.has(data.cadence)) {
+    fileErrors.push(`invalid cadence "${data.cadence}"`);
+  }
+
+  if (typeof data.summary === 'string') {
+    if (data.summary.length < SUMMARY_MIN_LENGTH) {
+      fileErrors.push(`summary too short (${data.summary.length} < ${SUMMARY_MIN_LENGTH} chars)`);
+    }
+    if (data.summary.length > SUMMARY_MAX_LENGTH) {
+      fileErrors.push(`summary too long (${data.summary.length} > ${SUMMARY_MAX_LENGTH} chars)`);
+    }
+    if (CADENCE_LEAD_RE.test(data.summary)) {
+      fileErrors.push('summary must describe the check directly without leading cadence/event boilerplate');
+    }
+    if (/\b(?:upload files?|mcp)\b/i.test(data.summary)) {
+      fileErrors.push('summary must stay tool-agnostic (do not mention file uploads or MCP)');
+    }
   }
 
   if (typeof data.updated === 'string' && !DATE_RE.test(data.updated)) {
@@ -110,10 +91,8 @@ for (const file of files) {
   const promptBlock = /```[\w-]*\n([\s\S]*?)\n```/.exec(sections.get('prompt') ?? '');
   if (!promptBlock || !promptBlock[1].trim()) {
     fileErrors.push('missing fenced code block inside "## Prompt"');
-  } else {
-    if (/\bgreenboard\b/i.test(promptBlock[1])) {
-      fileErrors.push('portable prompt inside "## Prompt" must not reference Greenboard');
-    }
+  } else if (/\bgreenboard\b/i.test(promptBlock[1])) {
+    fileErrors.push('portable prompt inside "## Prompt" must not reference Greenboard');
   }
 
   const faqs = splitSections(sections.get('faq') ?? '', 3);
@@ -130,9 +109,19 @@ for (const file of files) {
   }
 }
 
+if (fs.existsSync(CATALOG_PATH)) {
+  const actual = fs.readFileSync(CATALOG_PATH, 'utf8');
+  const expected = serializeCatalog();
+  if (actual !== expected) {
+    errors.push('catalog.json is out of date — run "npm run build:catalog"');
+  }
+} else {
+  errors.push('catalog.json is missing — run "npm run build:catalog"');
+}
+
 if (errors.length) {
-  console.error(`Validation failed (${errors.length} file(s)):\n` + errors.map((e) => `  - ${e}`).join('\n'));
+  console.error(`Validation failed (${errors.length} issue(s)):\n` + errors.map((e) => `  - ${e}`).join('\n'));
   process.exit(1);
 }
 
-console.log(`Validated ${files.length} agent files cleanly.`);
+console.log(`Validated ${entries.length} agent files and catalog.json cleanly.`);

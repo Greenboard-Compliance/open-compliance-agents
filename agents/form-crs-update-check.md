@@ -1,8 +1,8 @@
 ---
 title: Form CRS update check
 slug: form-crs-update-check
-category: Regulatory filings
-summary: "Event-driven agent that monitors changes to Form ADV, fee schedules, services, or disciplinary history to determine whether Form CRS requires an update and 60-day client delivery."
+category: Regulatory Filings
+summary: "Compares updates to Form ADV, fee schedules, services, conflicts, or disciplinary history against the current Form CRS across all five required sections. Flags materially inaccurate disclosures, calculates 30-day filing and 60-day retail delivery deadlines, and drafts redlined Form CRS edits within page limits."
 inputs:
   - Current filed Form CRS (Customer Relationship Summary)
   - "Proposed or recent changes to Form ADV Part 1A/2A, fee schedules, account minimums, service offerings, revenue-sharing conflicts, or disciplinary disclosures"

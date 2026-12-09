@@ -1,8 +1,8 @@
 ---
 title: Custodial account to household mapping
 slug: custodial-account-to-household-mapping
-category: Data quality
-summary: "Daily agent that compares unmapped custodial accounts against your firm’s client household directory using tax IDs, addresses, and account titles to propose clean household links."
+category: Data Analysis
+summary: "Compares unmapped custodial accounts against the client household directory by normalizing street addresses, tax identifiers, and account or trust titles. Scores high- and medium-confidence household matches, flags potential multi-household collisions, and splits results into approval and manual-investigation queues."
 inputs:
   - "Daily unmapped custodial account feed (custodian, masked account ID, account title, masked last-4 TIN/SSN if permitted, mailing address, rep code)"
   - "Your firm’s active client household directory (household ID, household name, primary/co-client names, mailing addresses, existing mapped accounts)"

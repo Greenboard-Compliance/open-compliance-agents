@@ -1,8 +1,8 @@
 ---
 title: Personal trade pre-clearance check
 slug: trade-pre-clearance
-category: Personal trading
-summary: "Evaluates an employee’s personal trade pre-clearance request against your restricted list, blackout windows, holding periods, and Code of Ethics rules."
+category: Trade Compliance
+summary: "Evaluates an employee’s personal trade pre-clearance request against active restricted and watch lists, client trade blackout windows, minimum holding periods, short-swing rules, and IPO/private-placement bans. Flags any rule conflict and outputs an Approve, Deny, or Escalate decision memo with rule citations."
 inputs:
   - "The employee’s pre-clearance request (employee, role, account, security/ticker/CUSIP, side, quantity/amount, IPO/private placement flag)"
   - Your firm’s active restricted list and watch list

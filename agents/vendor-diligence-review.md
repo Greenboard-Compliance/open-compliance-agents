@@ -1,8 +1,8 @@
 ---
 title: Vendor diligence questionnaire review
 slug: vendor-diligence-review
-category: Vendor management
-summary: "Reviews a vendor’s due diligence questionnaire, SOC 2 report, and security policies against your standards and drafts follow-up questions."
+category: Vendor Risk
+summary: "Reviews a vendor’s due diligence questionnaire, SOC 2 report, and security policies against firm diligence standards and Regulation S-P requirements. Flags DDQ-to-SOC-2 contradictions, audit exceptions, and required customer controls, suggests a risk tier, and drafts vendor follow-up questions."
 inputs:
   - "The vendor’s completed due diligence questionnaire (DDQ) and supporting attachments (SOC 2 Type II, ISO 27001, policies, DPA)"
   - "Your firm’s third-party diligence standards, risk-tier rubric, and required security/privacy controls"

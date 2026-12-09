@@ -1,8 +1,8 @@
 ---
 title: Exam request packet builder
 slug: exam-prep-packet
-category: "Reporting & exams"
-summary: "Takes an SEC or FINRA examination document request list and maps each numbered item to your supporting policies, logs, and reports, flagging gaps on day one."
+category: Policy Testing
+summary: "Parses every numbered item, date range, and format specification in an SEC or FINRA examination request letter and maps it against the firm’s available policies, logs, filings, and reports. Flags missing, partial, or privilege-sensitive items and builds a day-one production tracker and cover memo."
 inputs:
   - The SEC or FINRA examination document request letter (numbered items)
   - "Inventory or folder index of your firm’s policies, compliance logs, reports, filings, and prior exam responses"

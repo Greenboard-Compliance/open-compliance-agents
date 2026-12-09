@@ -1,8 +1,8 @@
 ---
 title: CRD change amendment check
 slug: crd-change-amendment-check
-category: Registration (FINRA)
-summary: "Daily agent that inspects changes in registered reps’ CRD records (disclosures, employment, exams, residences, registrations) and determines whether Form U4 or Form ADV Part 2B amendments are due within 30 days."
+category: Regulatory Filings
+summary: "Inspects changes in registered representatives’ CRD and filing records from the past 30 days across disclosures, employment, OBAs, branches, residences, exams, and registrations against Form U4 and Form ADV Part 2B baselines. Flags reportable updates, calculates 30-day deadlines, and drafts proposed edits."
 inputs:
   - "Recent FINRA CRD / IARD record changes or alert feed (rep name, CRD #, changed field, old value, new value, effective date)"
   - Current Form U4 and Form ADV Part 2B excerpts for affected reps

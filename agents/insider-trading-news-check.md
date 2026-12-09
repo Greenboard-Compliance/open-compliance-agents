@@ -1,8 +1,8 @@
 ---
 title: Insider trading news check
 slug: insider-trading-news-check
-category: Personal trading
-summary: "Weekly agent that reviews personal trades above a dollar threshold and checks news, earnings, and SEC filings around each trade date for potential MNPI timing red flags."
+category: Trade Compliance
+summary: "Reviews executed employee personal trades from the past 14 days over $10,000 (or firm threshold) and multi-employee ticker clusters against public financial news, earnings releases, M&A announcements, and SEC 8-K filings around the trade date. Flags profitable pre-announcement timing anomalies and logs clean checks."
 inputs:
   - "Past week’s executed personal trades (employee, security/ticker, side, share qty, dollar value, trade date/time)"
   - "Your firm’s dollar review threshold (per trade or aggregate weekly per employee/security, e.g., $10,000)"

@@ -1,8 +1,8 @@
 ---
 title: Unapproved event promotion
 slug: unapproved-event-promotion
-category: "Marketing & advertising"
-summary: "Weekly agent that scans outbound emails and social posts for promoted webinars, seminars, and client events and flags any without an approved marketing submission."
+category: Marketing Review
+summary: "Scans archived outbound emails and social posts from the past 14 days for promoted webinars, seminars, workshops, and client events and cross-checks each against approved marketing submissions by title, URL, or date. Flags unapproved promotions or co-sponsored events and drafts review records noting missing disclosures."
 inputs:
   - Past week’s archived outbound emails and social media posts
   - Approved marketing submissions and event-approval records

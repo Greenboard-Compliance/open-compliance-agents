@@ -1,8 +1,8 @@
 ---
 title: Compliance FAQ builder
 slug: compliance-faq-builder
-category: Firm administration
-summary: "On-request agent that turns recurring employee compliance questions from email or chat into clear, policy-cited FAQ entries for admin approval."
+category: Policy Testing
+summary: "Clusters recurring employee compliance questions from archived emails and chats over the past 90 days and cross-checks each topic against the firm’s written policies. Flags policy ambiguities instead of guessing, and drafts plain-language Q&A entries with do/don’t examples and exact policy citations for CCO approval."
 inputs:
   - "Recurring employee compliance questions (from compliance inbox exports, Slack/Teams Q&A threads, or support logs)"
   - "Your firm’s Compliance Manual, Code of Ethics, and internal policies (to anchor answers accurately)"

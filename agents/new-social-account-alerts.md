@@ -1,8 +1,8 @@
 ---
 title: New social account alerts
 slug: new-social-account-alerts
-category: "Marketing & advertising"
-summary: "Event-driven agent that flags whenever an employee connects a new social media account (LinkedIn, X, Instagram, TikTok, Facebook), checks policy eligibility, and drafts approval steps."
+category: Marketing Review
+summary: "Inspects newly submitted or linked employee social media accounts from the past 14 days across LinkedIn, X, Instagram, TikTok, and Facebook against the firm’s social media policy and rep registration status. Flags ineligible platforms, missing bio disclosures, or unverified archiving, and drafts a setup checklist."
 inputs:
   - "The new social account connection event (employee name, role/registration, platform, handle/URL, timestamp)"
   - Your firm’s social media policy and approved platforms list

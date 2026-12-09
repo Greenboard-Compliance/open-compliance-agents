@@ -1,8 +1,8 @@
 ---
 title: Form ADV annual amendment prep
 slug: form-adv-annual-amendment-prep
-category: Regulatory filings
-summary: "Annual agent that gathers year-end AUM, client counts, disciplinary disclosures, conflicts, and personnel changes to draft a Form ADV Part 1A, 2A, and 2B change checklist ahead of the 90-day filing deadline."
+category: Regulatory Filings
+summary: "Compares prior filed Form ADV Parts 1A, 2A, and 2B against the past year’s compliance library records, fee or conflict disclosures, disciplinary filings, outside business activities, and personnel changes. Flags every section requiring revision ahead of the 90-day filing deadline and drafts an Item 2 Summary of Material Changes."
 inputs:
   - "Current filed Form ADV Part 1A, Part 2A (Brochure), and Part 2B (Brochure Supplements)"
   - "Year-end regulatory assets under management (RAUM), account counts, client types, and custodian breakdown"

@@ -1,8 +1,8 @@
 ---
 title: Portfolio concentration across custodians
 slug: trade-concentration-across-venues
-category: Personal trading
-summary: "Daily agent that combines client and firm positions held across multiple custodians and venues and checks them against issuer, sector, and account-type concentration limits."
+category: Trade Compliance
+summary: "Aggregates client and firm security positions across custodians and venues by normalized CUSIP, ISIN, or ticker at both account and household levels. Flags breaches and near-cap warnings against issuer, sector, and asset-class concentration limits and reports each custodian’s exact slice."
 inputs:
   - "Daily position exports from each custodian, prime broker, or execution venue"
   - Client/household-to-account mapping and total household/account market values

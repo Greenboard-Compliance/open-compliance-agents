@@ -1,8 +1,8 @@
 ---
 title: Late quarterly attestation report
 slug: late-quarterly-attestation-report
-category: "Forms & attestations"
-summary: "Quarterly agent that audits attestation completion after the due date (such as Jan 31, Apr 30, Jul 31, Oct 31) and generates a compliance-file report of on-time, late, and still-missing submitters."
+category: Employee Monitoring
+summary: "Audits the most recently closed quarterly compliance attestation campaign against the assigned roster and documented leave or termination exceptions. Classifies every employee as on time, late with exact days overdue, or still missing, notes repeat late submitters from prior campaigns, and compiles manager escalations."
 inputs:
   - "Quarterly attestation campaign roster (employee name, department/manager, access-person status, assigned attestation, due date)"
   - "Submission records (completion timestamp, status, approved extensions or leave-of-absence flags)"

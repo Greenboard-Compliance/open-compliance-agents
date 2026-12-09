@@ -1,8 +1,8 @@
 ---
 title: Client death or incapacity notices
 slug: client-death-or-incapacity-notices
-category: Client reviews
-summary: "Daily agent that scans inbound emails and texts for notices from family members, attorneys, or executors reporting a client’s death or incapacity and drafts immediate advisor, operations, and trusted-contact follow-up steps."
+category: Client Due Diligence
+summary: "Scans archived inbound emails and texts from the past 7 days for death, probate, executor, hospice, diminished capacity, or Power of Attorney notices while filtering out unrelated condolences. Flags potential client death or FINRA Rule 2165 incapacity events and prepares an operations checklist and draft acknowledgment."
 inputs:
   - "Daily archived inbound emails, texts, and voicemail/meeting transcripts"
   - "Firm account-handling SOP for deceased or incapacitated clients (FINRA Rule 2165 trusted contact / senior protection, trading freeze, estate/executor documentation, fee-billing pause)"

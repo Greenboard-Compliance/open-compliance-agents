@@ -1,8 +1,8 @@
 ---
 title: Reg S-P text incident response
 slug: reg-s-p-text-incident-autopilot
-category: Communications surveillance
-summary: "Event-driven agent that inspects detected client PII in text or unencrypted messaging under amended SEC Regulation S-P, starts the incident timeline, and drafts escalation and customer notice records."
+category: Recordkeeping
+summary: "Inspects detected client PII exposures in text or unencrypted messaging against the firm’s Regulation S-P incident response plan, assessing exposed data types, recipients, and external access risk. Maps containment steps and the 30-day customer-notice clock, and drafts an internal escalation memo and conditional notice."
 inputs:
   - The flagged message alert or incident summary (avoiding unnecessary raw SSNs; use masked/tokenized identifiers where possible)
   - Your firm’s Regulation S-P Incident Response Plan (IRP) and notification timeline thresholds
