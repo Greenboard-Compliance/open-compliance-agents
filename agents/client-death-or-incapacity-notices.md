@@ -1,7 +1,7 @@
 ---
 title: Client death or incapacity notices
 slug: client-death-or-incapacity-notices
-category: Client Due Diligence
+category: Recordkeeping
 summary: "Scans archived inbound emails and texts from the past 7 days for death, probate, executor, hospice, diminished capacity, or Power of Attorney notices while filtering out unrelated condolences. Flags potential client death or FINRA Rule 2165 incapacity events and prepares an operations checklist and draft acknowledgment."
 inputs:
   - "Daily archived inbound emails, texts, and voicemail/meeting transcripts"

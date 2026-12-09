@@ -1,7 +1,7 @@
 ---
 title: Undisclosed OBAs in email
 slug: undisclosed-obas-email
-category: Conflicts of Interest
+category: Employee Monitoring
 summary: "Scans archived employee emails from the past 14 days for outside business activity signals—including entity formations, board seats, consulting, speaking royalties, and secondary email signatures—and reconciles them against approved OBA disclosures. Flags unmatched activities and drafts pre-filled OBA forms and inquiries."
 inputs:
   - "Weekly archived employee emails (including subjects, bodies, signatures, and attachment names)"

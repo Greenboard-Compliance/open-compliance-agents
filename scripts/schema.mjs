@@ -2,18 +2,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 export const CATEGORY_DEFINITIONS = [
-  { slug: 'marketing_review', label: 'Marketing Review' },
-  { slug: 'recordkeeping', label: 'Recordkeeping' },
-  { slug: 'trade_compliance', label: 'Trade Compliance' },
-  { slug: 'policy_testing', label: 'Policy Testing' },
-  { slug: 'regulatory_filings', label: 'Regulatory Filings' },
   { slug: 'employee_monitoring', label: 'Employee Monitoring' },
-  { slug: 'gifts_and_hospitality', label: 'Gifts & Hospitality' },
-  { slug: 'conflicts_of_interest', label: 'Conflicts of Interest' },
+  { slug: 'trade_compliance', label: 'Trade Compliance' },
+  { slug: 'marketing_review', label: 'Marketing Review' },
+  { slug: 'regulatory_filings', label: 'Regulatory Filings' },
+  { slug: 'recordkeeping', label: 'Recordkeeping' },
+  { slug: 'policy_testing', label: 'Policy Testing' },
   { slug: 'vendor_risk', label: 'Vendor Risk' },
-  { slug: 'client_due_diligence', label: 'Client Due Diligence' },
-  { slug: 'aml_monitoring', label: 'AML Monitoring' },
-  { slug: 'data_analysis', label: 'Data Analysis' },
 ];
 
 export const CATEGORY_SLUG_BY_LABEL = new Map(

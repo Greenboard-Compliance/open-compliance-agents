@@ -1,7 +1,7 @@
 ---
 title: Custodial account to advisor mapping
 slug: custodial-account-to-advisor-mapping
-category: Data Analysis
+category: Trade Compliance
 summary: "Reconciles custodial rep codes on incoming client accounts against the active advisor directory and rep-code crosswalk. Flags unknown, shared/split, or terminated-advisor rep codes, uses household context to propose clean advisor mappings, and queues exceptions for operations review."
 inputs:
   - "Daily unmapped custodial account feed (custodian, masked account ID, account title, custodial rep code / master account #, branch code)"

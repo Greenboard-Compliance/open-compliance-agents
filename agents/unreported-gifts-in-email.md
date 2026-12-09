@@ -1,7 +1,7 @@
 ---
 title: Unreported gifts in email
 slug: unreported-gifts-in-email
-category: "Gifts & Hospitality"
+category: Employee Monitoring
 summary: "Scans archived employee emails from the past 14 days for gift deliveries, event tickets, hosted dinners, outings, and wholesaler hospitality, and matches extracted details against submitted G&E disclosures within a 14-day window. Flags unmatched items and drafts reminders requesting disclosure or confirmation of decline."
 inputs:
   - Daily archived employee emails (inbound and outbound)

@@ -1,7 +1,7 @@
 ---
 title: Annual household review tracker
 slug: annual-household-review-tracker
-category: Client Due Diligence
+category: Recordkeeping
 summary: "Tracks client household review records, compliance calendar dates, and advisory agreement documents in the compliance library to measure time since the last annual suitability or IPS review. Flags households overdue past 12 months, coming due within 60 days, or missing documented sign-off, and drafts advisor reminders."
 inputs:
   - "Active client household roster (household ID/name, assigned advisor, service tier, last annual review date, advisory agreement effective/renewal date, custodian/AUM)"
