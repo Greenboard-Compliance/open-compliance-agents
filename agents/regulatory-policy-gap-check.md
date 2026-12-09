@@ -1,8 +1,8 @@
 ---
 title: SEC rules vs. firm policies gap check
 slug: regulatory-policy-gap-check
-category: Regulatory change
-summary: Quarterly agent that compares new and amended SEC and FINRA rules against your written policies and procedures and drafts redlined updates.
+category: Policy Testing
+summary: "Breaks new and amended SEC and FINRA rules from the past 90 days into discrete policy, operational, recordkeeping, and disclosure obligations and scores the firm’s written policies as covered, partial, outdated, or missing. Drafts targeted redline edits matched to the manual’s numbering and a deadline-ordered workplan."
 inputs:
   - Your firm’s written compliance policies and procedures (WSPs / Compliance Manual)
   - "Recent SEC and FINRA rule amendments, adopting releases, risk alerts, or effective-date schedules"

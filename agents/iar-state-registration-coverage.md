@@ -1,8 +1,8 @@
 ---
 title: IAR state registration coverage
 slug: iar-state-registration-coverage
-category: Registration (FINRA)
-summary: Monthly agent that compares the states where each advisor’s clients reside against the states where that advisor holds active IAR registrations and flags potential state licensing gaps.
+category: Regulatory Filings
+summary: "Compares client residence states per advisor against active IAR state registrations, accounting for state places of business, strict zero-de-minimis states, and the 5-client Uniform Securities Act threshold. Flags potential licensing gaps or near-threshold counts and recommends IARD filings or coverage steps."
 inputs:
   - Client/household-to-advisor assignment export showing each client’s state of primary residence
   - Active state IAR registration roster per advisor (from IARD/CRD)

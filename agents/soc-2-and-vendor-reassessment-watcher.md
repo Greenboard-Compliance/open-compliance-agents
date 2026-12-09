@@ -1,8 +1,8 @@
 ---
 title: SOC 2 and vendor reassessment watcher
 slug: soc-2-and-vendor-reassessment-watcher
-category: Vendor management
-summary: "Monthly agent that audits vendor records for expiring SOC 2 or ISO 27001 reports, overdue annual reviews, and unassigned vendor owners."
+category: Vendor Risk
+summary: "Audits the vendor inventory for expiring SOC 2 or ISO 27001 coverage periods, upcoming or overdue annual reassessments, and missing or deactivated internal owners. Drafts renewal tasks and vendor outreach messages requesting updated audit reports and bridge letters for compliance approval."
 inputs:
   - "Your vendor inventory with criticality tiers, internal owners, last review dates, and next review due dates"
   - "SOC 2 Type II / ISO 27001 / penetration test metadata (report period end date, issuance date, bridge letter status)"

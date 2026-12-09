@@ -1,8 +1,8 @@
 ---
 title: Archive and content review rule tuner
 slug: archive-review-rule-tuner
-category: Communications surveillance
-summary: "Weekly agent that analyzes reviewer dispositions across your communications archive to identify noisy lexicon and AI rules, propose tuning edits, and spot missed risk patterns."
+category: Recordkeeping
+summary: "Analyzes cleared and escalated communications archive flags from the past 30 days by rule and channel to measure false-positive dismissal rates and missed risk patterns. Flags rules with dismissal rates above 80% alongside recurring escalated themes, and proposes targeted rule refinements for approval."
 inputs:
   - "Messages flagged by your communications archive lexicon or AI surveillance rules, with reviewer dispositions and notes"
   - "Your current lexicon terms, proximity rules, and AI surveillance prompts"

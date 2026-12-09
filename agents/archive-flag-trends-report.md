@@ -1,8 +1,8 @@
 ---
 title: Archive flag trends report
 slug: archive-flag-trends-report
-category: Communications surveillance
-summary: "Quarterly agent that aggregates communications surveillance flag volume by rule, channel, team, and reviewer outcome for CCO oversight and annual review files."
+category: Recordkeeping
+summary: "Aggregates communications surveillance flag volumes, escalation rates, and review turnaround times over the past 90 days across channels, rules, teams, and reviewers. Flags sudden volume drops indicating broken archive feeds, spike anomalies, and outlier reviewer clearance rates in an executive oversight memo."
 inputs:
   - "Quarterly communications archive flag summary (counts by rule, channel, department/team, reviewer, and final outcome)"
   - Prior quarter’s trend report for quarter-over-quarter comparison (optional)

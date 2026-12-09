@@ -6,7 +6,8 @@
   "description": "Open-source SEC and FINRA compliance AI agent definitions and portable prompts.",
   "license": "MIT",
   "scripts": {
-    "validate": "node scripts/validate.mjs"
+    "validate": "node scripts/validate.mjs",
+    "build:catalog": "node scripts/build-catalog.mjs"
   },
   "engines": {
     "node": ">=20"

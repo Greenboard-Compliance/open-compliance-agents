@@ -1,8 +1,8 @@
 ---
 title: Vendor inventory gaps
 slug: vendor-inventory-gaps
-category: Vendor management
-summary: "Quarterly agent that cross-checks policies, contracts, accounts payable lists, and annual reviews against your vendor inventory to surface unregistered vendors."
+category: Vendor Risk
+summary: "Cross-checks contracts, policies, and annual review documents in the compliance library against the official vendor inventory, normalizing corporate aliases and product names. Flags unregistered active third parties with inferred service and data-access details and drafts vendor onboarding records for review."
 inputs:
   - Your current vendor management inventory export
   - "Firm policies, procedures, and annual review documents referencing third-party tools or service providers"

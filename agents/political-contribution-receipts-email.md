@@ -1,8 +1,8 @@
 ---
 title: Political contribution receipts in email
 slug: political-contribution-receipts-email
-category: Outside activities
-summary: Daily agent that scans employee emails for campaign and PAC donation receipts (such as ActBlue or WinRed) and reconciles them against political contribution preclearances.
+category: Conflicts of Interest
+summary: "Scans archived employee emails from the past 14 days for campaign and PAC donation receipts (such as ActBlue, WinRed, or Anedot) while filtering out fundraising solicitations, and reconciles amounts and dates against political contribution preclearances and disclosures. Flags unmatched or recurring donations."
 inputs:
   - "Daily archived employee emails (headers, subjects, bodies)"
   - "Submitted political contribution preclearances and disclosures (employee, recipient/committee, amount, date, status)"

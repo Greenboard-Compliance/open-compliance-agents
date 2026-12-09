@@ -1,8 +1,8 @@
 ---
 title: Annual household review tracker
 slug: annual-household-review-tracker
-category: Client reviews
-summary: "Monthly agent that tracks when each client household last completed an annual suitability/IPS review and when advisory agreements expire, alerting advisors on overdue or upcoming renewals."
+category: Client Due Diligence
+summary: "Tracks client household review records, compliance calendar dates, and advisory agreement documents in the compliance library to measure time since the last annual suitability or IPS review. Flags households overdue past 12 months, coming due within 60 days, or missing documented sign-off, and drafts advisor reminders."
 inputs:
   - "Active client household roster (household ID/name, assigned advisor, service tier, last annual review date, advisory agreement effective/renewal date, custodian/AUM)"
   - "Recent meeting notes or CRM annual-review activity logs (optional, to catch completed reviews not yet updated in the tracker)"

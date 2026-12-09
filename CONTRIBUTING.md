@@ -8,13 +8,13 @@ Every agent lives at `agents/<slug>.md`, where `<slug>` is lowercase words joine
 
 ### Required frontmatter fields
 
-- `title` — Plain-language name with no `"Agent"` suffix
+- `title` — Plain-language name with no `"Agent"` suffix (max 60 characters)
 - `slug` — Matches the filename (`<slug>.md`)
-- `category` — One of the library's 17 compliance categories
-- `summary` — 1–2 sentences describing what the agent does, for whom, and on what cadence
+- `category` — One of the library's 12 compliance categories
+- `summary` — 2–3 sentences describing what records or sources the agent checks, what counts as a finding, and what it flags or drafts for review (100–450 characters; no leading cadence boilerplate and no tool/upload instructions)
 - `inputs` — Bullet list of what the user provides or connects
 - `outputs` — Bullet list of what the agent produces
-- `cadence` — e.g., `Daily`, `Weekly`, `Monthly`, `Quarterly`, `Annually`, `On event`, `On request`
+- `cadence` — e.g., `Daily`, `Weekly`, `Monthly`, `Quarterly`, `Annually`, `On demand`, `On event`, `On submission`, `Per request`, `Real time`
 - `integrations` — Inline list such as `[Upload files, Any MCP connector]`
 - `tags` — Search terms (no commas inside individual tags)
 - `version` — Semver (e.g., `1.0.0`)
@@ -37,10 +37,11 @@ Every agent lives at `agents/<slug>.md`, where `<slug>` is lowercase words joine
 - **Human in the loop:** Every prompt must cite exact source documents/records, separate facts from judgment, and require human review before any filing, communication, or policy decision.
 - **Plain language & rule citations:** Name relevant SEC or FINRA rules accurately (e.g., SEC Rule 206(4)-1, Rule 204A-1, Rule 206(4)-7, Rule 204-2, Reg S-P, FINRA Rules 2210, 3110, 3220, 3270, 4530).
 
-## Validate locally
+## Build and validate locally
 
-Before opening a pull request, run:
+After adding or editing any agent file, regenerate `catalog.json` and run validation before opening a pull request:
 
 ```bash
+npm run build:catalog
 npm run validate
 ```

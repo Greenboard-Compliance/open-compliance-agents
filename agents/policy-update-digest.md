@@ -1,8 +1,8 @@
 ---
 title: Regulatory update digest
 slug: policy-update-digest
-category: Regulatory change
-summary: "Weekly agent that summarizes recent SEC, FINRA, and state regulatory updates and ranks which ones matter for your firm and why."
+category: Policy Testing
+summary: "Reviews SEC, FINRA, and state securities regulatory updates, proposed rules, and risk alerts published over the past 14 days against the firm’s registrations, client types, and written policies. Ranks items by High Impact or Monitor tier with compliance dates and citations, and drafts a concise leadership digest."
 inputs:
   - "Regulatory updates, bulletins, risk alerts, or rule proposals from the period (SEC, FINRA, NASAA/state regulators)"
   - "A short profile of your firm: registrations, business lines, client base, and products"

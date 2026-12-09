@@ -1,8 +1,8 @@
 ---
 title: Onboarding completion alerts
 slug: onboarding-completion-alerts
-category: "People & access"
-summary: "Event-driven agent that monitors new employees’ compliance onboarding tasks, verifies completeness when marked done, and sends a clean sign-off alert to the compliance admin."
+category: Employee Monitoring
+summary: "Checks completed new-hire compliance onboarding checklists against role requirements and the 10-day Rule 204A-1 window across Code of Ethics, manual acknowledgments, holdings, OBAs, private investments, political contributions, and social accounts. Flags missing items or affirmative disclosures needing follow-up."
 inputs:
   - "New-hire compliance onboarding completion event (employee name, role/department, start date, completion date, submitted items)"
   - "Firm compliance onboarding checklist (Initial Holdings Report / brokerage links, Code of Ethics ack, Compliance Manual ack, OBA/private-investment/political disclosure forms, social media registration)"

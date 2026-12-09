@@ -1,8 +1,8 @@
 ---
 title: Privacy notice annual delivery check
 slug: privacy-notice-annual-delivery-email
-category: Regulatory filings
-summary: Annual agent that checks archived outbound emails (and postal/portal logs) to verify whether the annual Regulation S-P privacy notice was delivered to every covered customer.
+category: Regulatory Filings
+summary: "Checks the firm’s privacy policy for FAST Act annual-notice exception eligibility and reviews archived outbound emails and compliance library delivery records from the past 12 months for Regulation S-P privacy notice distribution. Flags bounced, missing, or unconsented e-deliveries and drafts catch-up notices."
 inputs:
   - "Active individual/retail client roster covered by Regulation S-P (client name, email, start date, delivery preference)"
   - "Archived outbound emails from the calendar year showing privacy notice deliveries (attachments, links, subject lines, bounces)"

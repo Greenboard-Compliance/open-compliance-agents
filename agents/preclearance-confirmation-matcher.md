@@ -1,8 +1,8 @@
 ---
 title: Preclearance confirmation matcher
 slug: preclearance-confirmation-matcher
-category: Personal trading
-summary: Daily agent that reconciles approved personal trade preclearances against executed brokerage trades to find expired/unexecuted approvals and trades executed without preclearance.
+category: Trade Compliance
+summary: "Reconciles approved personal trade preclearances against executed brokerage trades from the past 30 days by employee, security, side, approval window, and approved size. Flags unexecuted expired approvals for cleanup and highlights non-exempt trades executed without preclearance, outside the window, or over approved limits."
 inputs:
   - "Approved personal trade preclearances (request ID, employee, ticker/CUSIP, side, approved qty/$, approval timestamp, expiration timestamp)"
   - Executed personal brokerage trades / trade confirmations for the matching window

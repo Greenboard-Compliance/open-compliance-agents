@@ -1,8 +1,8 @@
 ---
 title: Compliance workflow and task builder
 slug: compliance-workflow-task-builder
-category: "Workflows & tasks"
-summary: "On-request agent that turns a plain-language compliance policy or process description into a structured workflow with tasks, owners, cadences, guardrails, and evidence steps."
+category: Policy Testing
+summary: "Translates a compliance policy or supervisory process description into a structured workflow specification with triggers, inputs, ordered tasks, approval gates, SLAs, escalations, and books-and-records evidence steps. Flags ambiguous ownership or deadlines and prepares a draft workflow blueprint for admin review."
 inputs:
   - "A plain-language description of the compliance process, policy section, or regulatory requirement you want operationalized"
   - "Team roles available (e.g., CCO, Compliance Analyst, Supervising Principal, Rep/Advisor, Operations)"

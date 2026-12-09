@@ -1,8 +1,8 @@
 ---
 title: Watched-user flag alerts
 slug: watched-user-flag-alerts
-category: Communications surveillance
-summary: Real-time or high-frequency agent that monitors flagged communications for specific watched users (such as reps under heightened supervision) and prepares immediate reviewer alerts.
+category: Recordkeeping
+summary: "Matches flagged communications against the roster of watched users under heightened supervision across sender, recipient, and CC/BCC fields. Flags hits overlapping each rep’s supervision triggers and packages an immediate escalation brief with quoted excerpts, rule citations, and timestamped audit details."
 inputs:
   - "Incoming flagged messages or archive alerts (message ID, timestamp, sender/recipient, rule triggered, excerpt)"
   - "Your firm’s watched-user list (heightened supervision reps, senior executives, departing employees, watchlist reviewers) and their assigned reviewers"

@@ -1,8 +1,8 @@
 ---
 title: Restricted and watch list hygiene
 slug: restricted-and-watch-list-hygiene
-category: Personal trading
-summary: "Weekly agent that audits your compliance restricted and watch lists for expired entries, missing tickers or CUSIPs, duplicate names, and stale untouched items."
+category: Trade Compliance
+summary: "Audits active compliance restricted and watch lists for passed expiration dates, missing tickers or CUSIPs, duplicate issuers, missing justifications or owners, and stale entries untouched past 90 days (watch list) or 180 days (restricted list). Outputs a hygiene scorecard with removal, merge, and enrichment proposals."
 inputs:
   - "Current restricted list and watch list export (issuer name, ticker, CUSIP/ISIN, list type, added date, expiration/review date, owner, reason/notes)"
   - "Your firm’s compliance-list governance policy (default review cadence, required identifiers, expiration rules)"

@@ -1,8 +1,8 @@
 ---
 title: Preclearances approved by email
 slug: preclearances-approved-by-email
-category: Personal trading
-summary: Daily agent that scans archived emails for personal trade approvals granted over email instead of in your preclearance system and checks whether a formal system record exists.
+category: Trade Compliance
+summary: Scans archived emails from the past 14 days for personal trade permissions requested or granted informally over email and reconciles them against formal preclearance requests within a three-business-day window. Flags unmatched email approvals and drafts pre-filled preclearance records with message citations.
 inputs:
   - Daily archived emails between employees and compliance/supervisors mentioning personal trades or preclearance
   - Personal trade preclearance system records for the matching window

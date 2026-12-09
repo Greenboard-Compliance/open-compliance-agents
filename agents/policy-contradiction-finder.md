@@ -1,8 +1,8 @@
 ---
 title: Policy contradiction finder
 slug: policy-contradiction-finder
-category: Regulatory change
-summary: "Quarterly agent that reads across all your firm’s policies, manuals, and disclosures to surface internal contradictions (such as differing gift limits or blackout rules) with suggested fixes."
+category: Policy Testing
+summary: "Compares rules, dollar limits, deadlines, approval roles, and definitions across the firm’s policies, manuals, and disclosures on core topics such as gifts, trading, OBAs, privacy, and complaints. Flags internal contradictions, ambiguities, and stale cross-references and drafts harmonized replacement language."
 inputs:
   - "Your complete set of compliance policies, procedures, Code of Ethics, Form ADV Part 2A/2B, employee handbook, and marketing/social policies"
   - Priority list of which document serves as the firm’s authoritative baseline if conflicts arise (optional)

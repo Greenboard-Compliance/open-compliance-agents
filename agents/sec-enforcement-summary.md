@@ -1,8 +1,8 @@
 ---
 title: SEC enforcement summary
 slug: sec-enforcement-summary
-category: Regulatory change
-summary: Monthly agent that summarizes SEC and FINRA enforcement actions relevant to your firm’s business model and routes an executive briefing for review and filing.
+category: Policy Testing
+summary: "Screens SEC and FINRA enforcement orders published over the past 30 days relevant to the firm’s business model, extracting rules violated, control failures, and sanctions while filtering out unrelated sectors. Translates each relevant order into concrete internal control questions in an executive briefing memo."
 inputs:
   - "Recent SEC litigation releases, administrative proceedings, or FINRA disciplinary actions (or web search access)"
   - "Your firm’s profile (business lines, products, retail/private funds, custody, social media, AI usage)"

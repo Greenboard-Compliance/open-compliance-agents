@@ -1,8 +1,8 @@
 ---
 title: Form U5 deadline watcher
 slug: u5-deadline-watcher
-category: Registration (FINRA)
-summary: "Event-driven agent that starts the 30-day FINRA Form U5 filing clock when an employee is terminated, drafts the Form U5 and termination-reason checks, and sets milestone reminders."
+category: Regulatory Filings
+summary: "Reviews employee termination records against active broker-dealer and IAR registrations to calculate the 30-calendar-day FINRA Form U5 deadline and intermediate milestones. Screens termination reasons and Item 7 disclosure triggers, and drafts a Form U5 preparation packet and former-rep copy notice."
 inputs:
   - "HRIS termination event or offboarding notice (employee name, CRD #, termination effective date, reason voluntary vs. involuntary/permitted to resign, active registrations)"
   - "Any HR/compliance investigation, complaint, or internal review notes surrounding the departure (required for Item 7 disclosure checks)"

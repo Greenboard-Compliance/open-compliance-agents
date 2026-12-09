@@ -1,8 +1,8 @@
 ---
 title: Form ADV Part 2B vs. Form U4 sync check
 slug: adv-2b-vs-u4-sync-check
-category: Registration (FINRA)
-summary: "Weekly agent that compares each supervised person’s Form ADV Part 2B brochure supplement against their latest Form U4/CRD record to catch mismatches across disciplinary history, OBAs, employment, education, and exams."
+category: Regulatory Filings
+summary: "Compares each supervised person’s Form ADV Part 2B brochure supplement against their latest Form U4/CRD record across education, exams, disciplinary disclosures, outside business activities, employment history, and supervisor details. Flags mismatches or missing supplements and drafts redlines for the stale document."
 inputs:
   - Form ADV Part 2B brochure supplements for each supervised person
   - Latest Form U4 / CRD snapshots for the same individuals

@@ -1,8 +1,8 @@
 ---
 title: Website archive failure alerts
 slug: website-archive-failure-alerts
-category: Archive health
-summary: "Daily agent that audits scheduled website archive captures for failed, timed-out, incomplete, or blank-page crawls and prepares a prioritized remediation and retry queue."
+category: Recordkeeping
+summary: "Audits scheduled website archive capture logs for HTTP errors, DNS/TLS failures, timeouts, blank pages, bot-challenge interstitials, and sharp drops in captured content size. Prioritizes core marketing and campaign URLs, diagnoses likely root causes, and prepares a remediation queue and IT escalation notices."
 inputs:
   - "Daily website capture job logs (monitored URL, capture timestamp, HTTP status, crawl status Success/Failed/Timeout, byte size / word count / screenshot indicator, error message)"
   - "Baseline page size / expected capture metrics from prior successful crawls (optional, to catch \"silent blank page\" 200 OK failures)"

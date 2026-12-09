@@ -1,8 +1,8 @@
 ---
 title: Approved designation sync
 slug: approved-designation-sync
-category: "People & access"
-summary: "Daily agent that finds newly approved professional designations and degrees (CFP, CFA, CPA, ChFC) and drafts updates for employee compliance profiles and Form ADV Part 2B."
+category: Employee Monitoring
+summary: "Matches employee designations and degrees (such as CFP, CFA, CPA, or ChFC) approved in the past 30 days against current employee profiles and Form ADV Part 2B disclosures. Flags missing credential verification proof or unsynced disclosures and drafts profile updates and Part 2B Item 2 additions for approval."
 inputs:
   - "Newly approved professional designation, license, or degree requests since the last run (employee name, designation/degree, granting body, approval date, verification proof)"
   - "Current employee compliance profiles and Form ADV Part 2B Item 2 (Educational Background & Business Experience) text"

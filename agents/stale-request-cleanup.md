@@ -1,8 +1,8 @@
 ---
 title: Stale request cleanup
 slug: stale-request-cleanup
-category: "Workflows & tasks"
-summary: "Monthly agent that identifies approvals, employee requests, and workflow runs left open with no activity for months and proposes close, cancel, or reassign actions."
+category: Employee Monitoring
+summary: "Reviews open employee requests, approvals, and workflow runs inactive for more than 30 days to identify abandoned drafts, duplicate tickets, and departed submitters. Recommends whether to close, cancel, or follow up on legally required items (such as complaints or holdings reports) in a reviewable cleanup queue."
 inputs:
   - "Open employee requests, approvals, and workflow runs (ID, type, submitter, assignee, created date, last activity date, status)"
   - "Your firm’s staleness thresholds by request type (e.g., unexecuted preclearance >5 days, open G&E/OBA draft >60 days, general workflow >90 days)"

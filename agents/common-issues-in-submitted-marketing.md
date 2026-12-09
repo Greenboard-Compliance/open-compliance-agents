@@ -1,8 +1,8 @@
 ---
 title: Common issues in submitted marketing
 slug: common-issues-in-submitted-marketing
-category: "Marketing & advertising"
-summary: Weekly agent that groups findings from recent marketing review submissions to surface recurring rep mistakes and draft targeted training points.
+category: Marketing Review
+summary: "Analyzes marketing review submissions and reviewer feedback from the past 30 days to classify recurring compliance issues such as substantiation, promissory claims, performance disclosures, and ratings. Flags top rejection themes by content type and submitter group, and drafts field training points with compliant examples."
 inputs:
   - "Past 7–30 days of marketing review submissions, reviewer comments, rejections, and required edits"
   - "Submitter metadata (author, team, branch, or content type such as deck, social, email, blog)"

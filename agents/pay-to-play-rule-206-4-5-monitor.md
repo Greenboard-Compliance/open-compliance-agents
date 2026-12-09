@@ -1,8 +1,8 @@
 ---
 title: Pay-to-Play (Rule 206(4)-5) monitor
 slug: pay-to-play-rule-206-4-5-monitor
-category: Outside activities
-summary: "Weekly agent that audits employee political contributions against SEC Rule 206(4)-5 $150 / $350 de minimis limits, election-cycle aggregation, and two-year look-back windows for covered associates."
+category: Conflicts of Interest
+summary: "Aggregates employee political contribution disclosures by covered associate, candidate, and election cycle across the past two years against SEC Rule 206(4)-5 $150/$350 de minimis limits and new-hire look-back rules. Flags contributions exceeding caps or near limits and highlights any within the 60-day refund cure window."
 inputs:
   - "Cumulative employee political contribution ledger (employee, covered-associate status, hire/promotion date, candidate/committee/PAC, office sought & current office held, election cycle Primary/General, eligible-to-vote flag, amount, date)"
   - "List of current and prospective government entity clients (state/municipal pensions, endowments, treasuries) and solicitation dates"

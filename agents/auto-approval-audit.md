@@ -1,8 +1,8 @@
 ---
 title: Auto-approval audit
 slug: auto-approval-audit
-category: "Forms & attestations"
-summary: "Weekly agent that audits employee form submissions (OBAs, G&E, private investments, political contributions) that were auto-approved without human review and flags the settings that caused them."
+category: Employee Monitoring
+summary: "Audits employee disclosure submissions (OBAs, gifts and entertainment, private investments, political contributions) from the past 30 days that were auto-approved without human review. Flags high-risk auto-approvals, missing dollar amounts, or policy-threshold hits and queues items for compliance re-review."
 inputs:
   - "Weekly log of approved employee disclosures and preclearances (submission ID, form type, employee, key values/amounts, approval mode Auto vs. Human Reviewer, approver, timestamp)"
   - "Form auto-approval rules/configuration settings (de minimis thresholds, rule conditions)"

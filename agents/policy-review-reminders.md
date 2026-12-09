@@ -1,8 +1,8 @@
 ---
 title: Policy review reminders
 slug: policy-review-reminders
-category: Regulatory change
-summary: Monthly agent that checks your policy register for documents not reviewed within the past 12 months and prepares targeted review tasks for policy owners.
+category: Policy Testing
+summary: "Audits the firm’s policy register against each document’s last documented review date and required review cadence (default 12 months). Flags overdue policies, items coming due within 60 days, and unassigned or inactive policy owners, and drafts targeted owner reminder emails and review checklists."
 inputs:
   - "Your policy and procedure register (policy title, section/owner, last reviewed date, approval date, review cadence)"
   - "Target review window (default: 12 months under SEC Rule 206(4)-7 / annual FINRA Rule 3120 cadence, plus 30/60-day upcoming warnings)"

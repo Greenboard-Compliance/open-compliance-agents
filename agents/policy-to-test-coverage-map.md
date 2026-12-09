@@ -1,8 +1,8 @@
 ---
 title: Policy-to-test coverage map
 slug: policy-to-test-coverage-map
-category: "Reporting & exams"
-summary: "Quarterly agent that maps every requirement in your compliance policies to the recurring workflow, supervisory control, or test that monitors it, highlighting untested policy promises."
+category: Policy Testing
+summary: "Extracts affirmative monitoring, testing, reconciliation, and filing commitments from written compliance policies and maps each against active workflows and supervisory controls. Flags uncovered obligations, partial coverage, and cadence mismatches, and proposes concrete controls to close each gap."
 inputs:
   - "Your firm’s written policies and procedures (Compliance Manual, WSPs, Code of Ethics)"
   - "Inventory of active compliance workflows, supervisory reviews, testing procedures, and monitoring agents"

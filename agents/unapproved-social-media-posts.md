@@ -1,8 +1,8 @@
 ---
 title: Unapproved social media posts
 slug: unapproved-social-media-posts
-category: "Marketing & advertising"
-summary: Daily agent that compares posts published on linked employee and firm social accounts against approved marketing submissions and flags unapproved posts.
+category: Marketing Review
+summary: "Compares archived social posts from linked employee and firm accounts over the past 7 days against approved marketing submissions. Separates personal posts from business advertisements, flags unapproved posts with performance, testimonial, or promissory risk under SEC Rule 206(4)-1, and prepares a remediation queue."
 inputs:
   - "Recent posts from monitored social media accounts (LinkedIn, X, Facebook, Instagram, YouTube, TikTok) with URLs, timestamps, and text/media"
   - Approved marketing review submissions and pre-approved content library items

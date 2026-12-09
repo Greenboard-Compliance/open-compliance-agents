@@ -1,8 +1,8 @@
 ---
 title: Enforcement self-check
 slug: enforcement-self-check
-category: Regulatory change
-summary: "Monthly agent that takes relevant SEC or FINRA enforcement actions and tests your own firm’s records against the same fact patterns, documenting findings or \"no hits\" as evidence."
+category: Policy Testing
+summary: "Extracts testable control failures from SEC and FINRA enforcement orders published in the past 30 days and tests the firm’s policies, disclosures, filings, and compliance logs against the same fact patterns. Flags internal exceptions or documents clean \"no hits\" evidence in a formal self-check memo."
 inputs:
   - Selected SEC or FINRA enforcement orders relevant to the firm (from the monthly summary or supplied releases)
   - "Corresponding internal firm data exports or testing logs (e.g., off-channel flags, G&E ledger, preclearance logs, fee billing samples, marketing approvals)"

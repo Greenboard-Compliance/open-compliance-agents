@@ -1,8 +1,8 @@
 ---
 title: Attestation chaser
 slug: attestation-chaser
-category: "Forms & attestations"
-summary: Weekly agent that tracks who still owes a quarterly or annual compliance attestation and drafts escalating reminders for employees and their managers ahead of the deadline.
+category: Employee Monitoring
+summary: "Checks active compliance attestation campaigns against employee completion statuses and due dates, excluding documented leave or terminated users. Flags pending employees within 7 days of the deadline or overdue, groups them by manager, and drafts tiered employee reminders and manager escalation summaries."
 inputs:
   - "Active attestation campaign roster (who must attest to what, manager, role, due date)"
   - Current completion statuses (completed vs. pending/in-progress)

@@ -1,8 +1,8 @@
 ---
 title: "Legal disclosure 'Yes' answers"
 slug: legal-disclosure-yes-answers
-category: "Forms & attestations"
-summary: "Submission-triggered agent that flags any employee answering \"Yes\" to a legal, regulatory, disciplinary, complaint, lien, or bankruptcy question on an attestation and drafts follow-up and U4/ADV 2B checks."
+category: Employee Monitoring
+summary: "Screens employee attestation and disclosure responses from the past 14 days for \"Yes\" or ambiguous answers to legal, regulatory, criminal, complaint, lien, judgment, or bankruptcy questions against prior U4/ADV DRPs. Flags 30-day Form U4 Item 14 or FINRA Rule 4530 clocks and drafts an escalation alert and document request."
 inputs:
   - "Completed employee attestation or disclosure questionnaire submission (employee name, role/CRD #, question text, Yes/No answer, free-text explanation, attachments, submission date)"
   - "Employee’s existing Form U4 Item 14 / Form ADV Part 2B Item 3 status (optional, to check if already disclosed)"

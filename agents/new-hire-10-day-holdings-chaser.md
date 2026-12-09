@@ -1,8 +1,8 @@
 ---
 title: New hire 10-day holdings chaser
 slug: new-hire-10-day-holdings-chaser
-category: Personal trading
-summary: Weekly agent that tracks new access persons against the SEC Rule 204A-1 10-day deadline for Initial Holdings Reports or brokerage connections and drafts overdue alerts and reminders.
+category: Trade Compliance
+summary: "Tracks newly hired or designated access persons against the SEC Rule 204A-1 10-calendar-day deadline for Initial Holdings Reports and brokerage account connections. Buckets employees as due soon, urgent, or overdue, flags unlinked accounts, and drafts tailored reminders and overdue exception notes."
 inputs:
   - "New hire / newly designated access-person roster (employee name, email, manager, hire/designation date, access-person flag)"
   - Initial Holdings Report (IHR) submissions and connected brokerage account statuses

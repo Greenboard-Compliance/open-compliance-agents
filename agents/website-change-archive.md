@@ -1,8 +1,8 @@
 ---
 title: Live website drift check
 slug: website-change-archive
-category: "Marketing & advertising"
-summary: "Weekly agent that compares your live public website against the last approved version, flags changed copy, performance claims, or removed disclosures, and routes unapproved edits for review."
+category: Marketing Review
+summary: "Compares live public website pages against approved marketing submissions and prior archived snapshots from the past 30 days to isolate copy, numeric, disclosure, and link changes. Flags unapproved drift—especially performance claims, testimonials, or removed disclosures under SEC Rule 206(4)-1—and drafts review tickets."
 inputs:
   - "The list of public firm URLs to monitor (homepage, product/strategy pages, team bios, disclosures, landing pages)"
   - Snapshots or exports of the last compliance-approved copy for each page

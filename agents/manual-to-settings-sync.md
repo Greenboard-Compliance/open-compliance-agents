@@ -1,8 +1,8 @@
 ---
 title: Compliance manual to system settings sync
 slug: manual-to-settings-sync
-category: Regulatory change
-summary: "Reads your compliance manual whenever it is updated and compares stated thresholds and rules against your compliance system settings, surveillance lexicons, and trade tests."
+category: Policy Testing
+summary: "Extracts testable thresholds and rules from the firm’s compliance manual—covering gifts, political contributions, trading blackouts, holding periods, attestations, and prohibited communications—and checks them against active compliance policies, forms, and workflows. Flags mismatches or gaps and drafts cited updates."
 inputs:
   - Updated Compliance Manual / WSPs / Code of Ethics
   - "Current compliance system configuration export (G&E dollar limits, preclearance blackout windows, holding periods, surveillance lexicon rules, attestation cadences)"

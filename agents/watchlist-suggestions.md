@@ -1,8 +1,8 @@
 ---
 title: Watchlist suggestions
 slug: watchlist-suggestions
-category: Personal trading
-summary: "Weekly agent that analyzes personal and client trading, firm research, and communications to suggest securities that compliance may want to add to the watch or restricted list."
+category: Trade Compliance
+summary: "Analyzes employee personal trades, preclearance requests, and archived communications from the past 30 days for concentrated or recurring activity in securities not yet on the watch or restricted list. Flags uncovered securities with potential conflict or MNPI exposure and outputs ranked watchlist additions with citations."
 inputs:
   - Recent personal trading activity and preclearance requests
   - "Recent client block trades, concentrated holdings, or model-rebalance changes"
