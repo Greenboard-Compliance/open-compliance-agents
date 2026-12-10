@@ -10,9 +10,9 @@
 
 # Open Compliance Agents
 
-An open-source library of **70 AI compliance agents** across **7 compliance categories** for SEC-registered investment advisers, FINRA-registered broker-dealers, private funds, and financial institutions.
+An open-source library of **71 AI compliance agents** across **7 compliance categories** for SEC-registered investment advisers, FINRA-registered broker-dealers, private funds, and financial institutions.
 
-[![Agents](https://img.shields.io/badge/Agents-70-00a87e)](https://www.greenboard.com/agents)
+[![Agents](https://img.shields.io/badge/Agents-71-00a87e)](https://www.greenboard.com/agents)
 [![Categories](https://img.shields.io/badge/Categories-7-00a87e)](#agent-catalog)
 [![License](https://img.shields.io/badge/License-MIT-00a87e)](LICENSE)
 
@@ -107,7 +107,7 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 </details>
 
 <details open>
-<summary><strong>Recordkeeping (9)</strong></summary>
+<summary><strong>Recordkeeping (10)</strong></summary>
 
 | Agent | Cadence | What it does |
 | --- | --- | --- |
@@ -117,6 +117,7 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 | [Client death or incapacity notices](https://www.greenboard.com/agents/client-death-or-incapacity-notices) ([source](agents/client-death-or-incapacity-notices.md)) | Daily | Scans archived inbound emails and texts from the past 7 days for death, probate, executor, hospice, diminished capacity, or Power of Attorney notices while filtering out unrelated condolences. Flags potential client death or FINRA Rule 2165 incapacity events and prepares an operations checklist and draft acknowledgment. |
 | [Off-channel communication requests](https://www.greenboard.com/agents/off-channel-communication-requests) ([source](agents/off-channel-communication-requests.md)) | Weekly | Scans archived emails, chats, and texts from the past 14 days for language requesting to move business conversations to unapproved channels such as personal text, WhatsApp, Signal, or personal email. Filters out non-business mentions, classifies who initiated each switch, and outputs cited alerts with coaching notices. |
 | [Reg S-P text incident response](https://www.greenboard.com/agents/reg-s-p-text-incident-autopilot) ([source](agents/reg-s-p-text-incident-autopilot.md)) | On event | Inspects detected client PII exposures in text or unencrypted messaging against the firm’s Regulation S-P incident response plan, assessing exposed data types, recipients, and external access risk. Maps containment steps and the 30-day customer-notice clock, and drafts an internal escalation memo and conditional notice. |
+| [SEC recordkeeping cutover readiness check](https://www.greenboard.com/agents/sec-recordkeeping-cutover-readiness) ([source](agents/sec-recordkeeping-cutover-readiness.md)) | Quarterly | Assesses firm preparedness for the proposed SEC off-channel communications safe harbor and Rule 204-2 modernization across approved channel registries, AI meeting notetaker settings, annual training, incident review logs, vendor continuity plans, and prompt derived-record exports. Flags cutover gaps and drafts a prioritized CCO remediation roadmap. |
 | [Unlogged customer complaints](https://www.greenboard.com/agents/unlogged-customer-complaints) ([source](agents/unlogged-customer-complaints.md)) | Daily | Scans archived inbound and outbound client emails and texts from the past 7 days for allegations of fee disputes, execution errors, misrepresentation, reimbursement demands, or legal threats, and reconciles hits against the complaint log. Flags unlogged potential complaints ranked by severity with draft log entries. |
 | [Watched-user flag alerts](https://www.greenboard.com/agents/watched-user-flag-alerts) ([source](agents/watched-user-flag-alerts.md)) | Real time | Matches flagged communications against the roster of watched users under heightened supervision across sender, recipient, and CC/BCC fields. Flags hits overlapping each rep’s supervision triggers and packages an immediate escalation brief with quoted excerpts, rule citations, and timestamped audit details. |
 | [Website archive failure alerts](https://www.greenboard.com/agents/website-archive-failure-alerts) ([source](agents/website-archive-failure-alerts.md)) | Daily | Audits scheduled website archive capture logs for HTTP errors, DNS/TLS failures, timeouts, blank pages, bot-challenge interstitials, and sharp drops in captured content size. Prioritizes core marketing and campaign URLs, diagnoses likely root causes, and prepares a remediation queue and IT escalation notices. |
