@@ -1,8 +1,24 @@
+<div align="center">
+
+<a href="https://www.greenboard.com/greenboardgo">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icon-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/icon-light.svg" />
+    <img src="assets/icon-light.svg" alt="Greenboard" width="60" />
+  </picture>
+</a>
+
 # Open Compliance Agents
 
 An open-source library of **70 AI compliance agents** across **7 compliance categories** for SEC-registered investment advisers, FINRA-registered broker-dealers, private funds, and financial institutions.
 
-Browse the full interactive library, copy prompts with one click, or run them directly in your assistant at **[greenboard.com/agents](https://www.greenboard.com/agents)**.
+[![Agents](https://img.shields.io/badge/Agents-70-00a87e)](https://www.greenboard.com/agents)
+[![Categories](https://img.shields.io/badge/Categories-7-00a87e)](#agent-catalog)
+[![License](https://img.shields.io/badge/License-MIT-00a87e)](LICENSE)
+
+[Browse Agent Library](https://www.greenboard.com/agents) &middot; [Greenboard 2.0](https://www.greenboard.com/greenboardgo) &middot; [Agents 101](https://www.greenboard.com/agents/agents-101)
+
+</div>
 
 ## How to use these agents
 
@@ -15,7 +31,8 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 
 ## Agent catalog
 
-### Employee Monitoring (13)
+<details open>
+<summary><strong>Employee Monitoring (13)</strong></summary>
 
 | Agent | Cadence | What it does |
 | --- | --- | --- |
@@ -33,7 +50,10 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 | [Unreported gifts in email](https://www.greenboard.com/agents/unreported-gifts-in-email) ([source](agents/unreported-gifts-in-email.md)) | Daily | Scans archived employee emails from the past 14 days for gift deliveries, event tickets, hosted dinners, outings, and wholesaler hospitality, and matches extracted details against submitted G&E disclosures within a 14-day window. Flags unmatched items and drafts reminders requesting disclosure or confirmation of decline. |
 | [Workflows with no owner](https://www.greenboard.com/agents/workflows-with-no-owner) ([source](agents/workflows-with-no-owner.md)) | Weekly | Checks active compliance workflows and recurring tasks against the active employee roster across primary owners, fallback assignees, and escalation reviewers. Flags blank owners, deactivated or terminated assignees, and extended leaves, and proposes qualified replacement owners based on domain and licensing. |
 
-### Trade Compliance (15)
+</details>
+
+<details open>
+<summary><strong>Trade Compliance (15)</strong></summary>
 
 | Agent | Cadence | What it does |
 | --- | --- | --- |
@@ -53,7 +73,10 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 | [Watchlist suggestions](https://www.greenboard.com/agents/watchlist-suggestions) ([source](agents/watchlist-suggestions.md)) | Weekly | Analyzes employee personal trades, preclearance requests, and archived communications from the past 30 days for concentrated or recurring activity in securities not yet on the watch or restricted list. Flags uncovered securities with potential conflict or MNPI exposure and outputs ranked watchlist additions with citations. |
 | [Wire fraud signals](https://www.greenboard.com/agents/wire-fraud-signals) ([source](agents/wire-fraud-signals.md)) | Daily | Screens archived inbound emails and texts from the past 7 days for wire, ACH, or banking-instruction changes alongside spoofing indicators such as display-name mismatches, look-alike domains, free-webmail switches, and urgency or secrecy cues. Flags Critical and High signals with a mandatory callback checklist. |
 
-### Marketing Review (7)
+</details>
+
+<details open>
+<summary><strong>Marketing Review (7)</strong></summary>
 
 | Agent | Cadence | What it does |
 | --- | --- | --- |
@@ -65,7 +88,10 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 | [Unapproved event promotion](https://www.greenboard.com/agents/unapproved-event-promotion) ([source](agents/unapproved-event-promotion.md)) | Weekly | Scans archived outbound emails and social posts from the past 14 days for promoted webinars, seminars, workshops, and client events and cross-checks each against approved marketing submissions by title, URL, or date. Flags unapproved promotions or co-sponsored events and drafts review records noting missing disclosures. |
 | [Unapproved social media posts](https://www.greenboard.com/agents/unapproved-social-media-posts) ([source](agents/unapproved-social-media-posts.md)) | Daily | Compares archived social posts from linked employee and firm accounts over the past 7 days against approved marketing submissions. Separates personal posts from business advertisements, flags unapproved posts with performance, testimonial, or promissory risk under SEC Rule 206(4)-1, and prepares a remediation queue. |
 
-### Regulatory Filings (8)
+</details>
+
+<details open>
+<summary><strong>Regulatory Filings (8)</strong></summary>
 
 | Agent | Cadence | What it does |
 | --- | --- | --- |
@@ -78,7 +104,10 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 | [IAR state registration coverage](https://www.greenboard.com/agents/iar-state-registration-coverage) ([source](agents/iar-state-registration-coverage.md)) | Monthly | Compares client residence states per advisor against active IAR state registrations, accounting for state places of business, strict zero-de-minimis states, and the 5-client Uniform Securities Act threshold. Flags potential licensing gaps or near-threshold counts and recommends IARD filings or coverage steps. |
 | [Privacy notice annual delivery check](https://www.greenboard.com/agents/privacy-notice-annual-delivery-email) ([source](agents/privacy-notice-annual-delivery-email.md)) | Annually | Checks the firm’s privacy policy for FAST Act annual-notice exception eligibility and reviews archived outbound emails and compliance library delivery records from the past 12 months for Regulation S-P privacy notice distribution. Flags bounced, missing, or unconsented e-deliveries and drafts catch-up notices. |
 
-### Recordkeeping (9)
+</details>
+
+<details open>
+<summary><strong>Recordkeeping (9)</strong></summary>
 
 | Agent | Cadence | What it does |
 | --- | --- | --- |
@@ -92,7 +121,10 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 | [Watched-user flag alerts](https://www.greenboard.com/agents/watched-user-flag-alerts) ([source](agents/watched-user-flag-alerts.md)) | Real time | Matches flagged communications against the roster of watched users under heightened supervision across sender, recipient, and CC/BCC fields. Flags hits overlapping each rep’s supervision triggers and packages an immediate escalation brief with quoted excerpts, rule citations, and timestamped audit details. |
 | [Website archive failure alerts](https://www.greenboard.com/agents/website-archive-failure-alerts) ([source](agents/website-archive-failure-alerts.md)) | Daily | Audits scheduled website archive capture logs for HTTP errors, DNS/TLS failures, timeouts, blank pages, bot-challenge interstitials, and sharp drops in captured content size. Prioritizes core marketing and campaign URLs, diagnoses likely root causes, and prepares a remediation queue and IT escalation notices. |
 
-### Policy Testing (14)
+</details>
+
+<details open>
+<summary><strong>Policy Testing (14)</strong></summary>
 
 | Agent | Cadence | What it does |
 | --- | --- | --- |
@@ -111,7 +143,10 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 | [SEC enforcement summary](https://www.greenboard.com/agents/sec-enforcement-summary) ([source](agents/sec-enforcement-summary.md)) | Monthly | Screens SEC and FINRA enforcement orders published over the past 30 days relevant to the firm’s business model, extracting rules violated, control failures, and sanctions while filtering out unrelated sectors. Translates each relevant order into concrete internal control questions in an executive briefing memo. |
 | [SEC rules vs. firm policies gap check](https://www.greenboard.com/agents/regulatory-policy-gap-check) ([source](agents/regulatory-policy-gap-check.md)) | Quarterly | Breaks new and amended SEC and FINRA rules from the past 90 days into discrete policy, operational, recordkeeping, and disclosure obligations and scores the firm’s written policies as covered, partial, outdated, or missing. Drafts targeted redline edits matched to the manual’s numbering and a deadline-ordered workplan. |
 
-### Vendor Risk (4)
+</details>
+
+<details open>
+<summary><strong>Vendor Risk (4)</strong></summary>
 
 | Agent | Cadence | What it does |
 | --- | --- | --- |
@@ -120,8 +155,11 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 | [Vendor inventory gaps](https://www.greenboard.com/agents/vendor-inventory-gaps) ([source](agents/vendor-inventory-gaps.md)) | Quarterly | Cross-checks contracts, policies, and annual review documents in the compliance library against the official vendor inventory, normalizing corporate aliases and product names. Flags unregistered active third parties with inferred service and data-access details and drafts vendor onboarding records for review. |
 | [Vendor public events report](https://www.greenboard.com/agents/vendor-public-events-report) ([source](agents/vendor-public-events-report.md)) | Weekly | Scans public news, regulatory actions, court filings, and breach disclosures over the past 7 days for the firm’s critical vendors across security, legal, ownership, outage, leadership, and financial-distress risks while filtering out name collisions. Ranks material events by vendor tier and drafts reassessment tasks. |
 
+</details>
+
 ## Repository structure
 
+- `assets/` — Transparent light and dark brand icons for the README
 - `agents/<slug>.md` — One Markdown file per agent (YAML frontmatter + structured overview + portable prompt + FAQs)
 - `catalog.json` — Generated machine-readable catalog of all agents, categories, cadences, and portable prompts
 - `src/schema.rs` — Shared schema constants and Markdown parser
