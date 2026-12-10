@@ -52,7 +52,7 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Trade Compliance (15)</strong></summary>
 
 | Agent | Cadence | What it does |
@@ -75,7 +75,7 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Marketing Review (7)</strong></summary>
 
 | Agent | Cadence | What it does |
@@ -90,7 +90,7 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Regulatory Filings (8)</strong></summary>
 
 | Agent | Cadence | What it does |
@@ -106,7 +106,7 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Recordkeeping (9)</strong></summary>
 
 | Agent | Cadence | What it does |
@@ -123,7 +123,7 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Policy Testing (14)</strong></summary>
 
 | Agent | Cadence | What it does |
@@ -145,7 +145,7 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Vendor Risk (4)</strong></summary>
 
 | Agent | Cadence | What it does |
