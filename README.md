@@ -10,9 +10,9 @@
 
 # Open Compliance Agents
 
-An open-source library of **70 AI compliance agents** across **7 compliance categories** for SEC-registered investment advisers, FINRA-registered broker-dealers, private funds, and financial institutions.
+An open-source library of **75 AI compliance agents** across **7 compliance categories** for SEC-registered investment advisers, FINRA-registered broker-dealers, private funds, and financial institutions.
 
-[![Agents](https://img.shields.io/badge/Agents-70-00a87e)](https://www.greenboard.com/agents)
+[![Agents](https://img.shields.io/badge/Agents-75-00a87e)](https://www.greenboard.com/agents)
 [![Categories](https://img.shields.io/badge/Categories-7-00a87e)](#agent-catalog)
 [![License](https://img.shields.io/badge/License-MIT-00a87e)](LICENSE)
 
@@ -53,10 +53,11 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 </details>
 
 <details open>
-<summary><strong>Trade Compliance (15)</strong></summary>
+<summary><strong>Trade Compliance (16)</strong></summary>
 
 | Agent | Cadence | What it does |
 | --- | --- | --- |
+| [Best execution committee review](https://www.greenboard.com/agents/best-execution-committee-review) ([source](agents/best-execution-committee-review.md)) | Quarterly | Synthesizes quarterly execution quality reports, SEC Rule 605/606 data, commissions, soft-dollar arrangements, share-class/revenue-sharing reviews, and trade error logs against firm policy and Form ADV Item 12. Flags execution outliers, routing or fee conflicts, and error-handling gaps, and drafts a committee pack and minutes. |
 | [Brokerage connection lost alerts](https://www.greenboard.com/agents/brokerage-connection-lost-alerts) ([source](agents/brokerage-connection-lost-alerts.md)) | Daily | Checks employee brokerage account feeds for disconnected, errored, expired-credential, or stale connections with no sync in more than 7 days relative to Rule 204A-1 reporting deadlines. Groups broken accounts by employee and drafts consolidated relink instructions or account-closure checks for approval. |
 | [Custodial account to advisor mapping](https://www.greenboard.com/agents/custodial-account-to-advisor-mapping) ([source](agents/custodial-account-to-advisor-mapping.md)) | Daily | Reconciles custodial rep codes on incoming client accounts against the active advisor directory and rep-code crosswalk. Flags unknown, shared/split, or terminated-advisor rep codes, uses household context to propose clean advisor mappings, and queues exceptions for operations review. |
 | [Custodial account to household mapping](https://www.greenboard.com/agents/custodial-account-to-household-mapping) ([source](agents/custodial-account-to-household-mapping.md)) | Daily | Compares unmapped custodial accounts against the client household directory by normalizing street addresses, tax identifiers, and account or trust titles. Scores high- and medium-confidence household matches, flags potential multi-household collisions, and splits results into approval and manual-investigation queues. |
@@ -76,13 +77,14 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 </details>
 
 <details open>
-<summary><strong>Marketing Review (7)</strong></summary>
+<summary><strong>Marketing Review (8)</strong></summary>
 
 | Agent | Cadence | What it does |
 | --- | --- | --- |
 | [Common issues in submitted marketing](https://www.greenboard.com/agents/common-issues-in-submitted-marketing) ([source](agents/common-issues-in-submitted-marketing.md)) | Weekly | Analyzes marketing review submissions and reviewer feedback from the past 30 days to classify recurring compliance issues such as substantiation, promissory claims, performance disclosures, and ratings. Flags top rejection themes by content type and submitter group, and drafts field training points with compliant examples. |
 | [Content review turnaround report](https://www.greenboard.com/agents/content-review-turnaround-report) ([source](agents/content-review-turnaround-report.md)) | Monthly | Measures marketing review timestamps from the past 30 days from submission through first review, revision rounds, and final decision against a default 5-business-day SLA (or the firm’s stated SLA). Flags SLA breaches, outlier tickets, and stage bottlenecks by reviewer and content type in a turnaround scorecard. |
 | [Live website drift check](https://www.greenboard.com/agents/website-change-archive) ([source](agents/website-change-archive.md)) | Weekly | Compares live public website pages against approved marketing submissions and prior archived snapshots from the past 30 days to isolate copy, numeric, disclosure, and link changes. Flags unapproved drift—especially performance claims, testimonials, or removed disclosures under SEC Rule 206(4)-1—and drafts review tickets. |
+| [Marketing piece pre-review](https://www.greenboard.com/agents/marketing-piece-pre-review) ([source](agents/marketing-piece-pre-review.md)) | Per request | Reviews a draft advertisement, pitch deck, factsheet, commentary, or social post against SEC Rule 206(4)-1 and FINRA Rule 2210. Flags unsubstantiated or promissory claims, performance and hypothetical-return gaps, and missing testimonial or rating disclosures, and drafts cited redlines for principal review. |
 | [Marketing review rule tuner](https://www.greenboard.com/agents/marketing-review-rule-tuner) ([source](agents/marketing-review-rule-tuner.md)) | Weekly | Analyzes marketing review decisions, reviewer overrides, and manual reviewer comments from the past 30 days against the firm’s marketing review policy and checklist. Flags noisy checks with dismissal rates above 80% and recurring manual catches lacking coverage, and proposes cited rule updates for approval. |
 | [New social account alerts](https://www.greenboard.com/agents/new-social-account-alerts) ([source](agents/new-social-account-alerts.md)) | On event | Inspects newly submitted or linked employee social media accounts from the past 14 days across LinkedIn, X, Instagram, TikTok, and Facebook against the firm’s social media policy and rep registration status. Flags ineligible platforms, missing bio disclosures, or unverified archiving, and drafts a setup checklist. |
 | [Unapproved event promotion](https://www.greenboard.com/agents/unapproved-event-promotion) ([source](agents/unapproved-event-promotion.md)) | Weekly | Scans archived outbound emails and social posts from the past 14 days for promoted webinars, seminars, workshops, and client events and cross-checks each against approved marketing submissions by title, URL, or date. Flags unapproved promotions or co-sponsored events and drafts review records noting missing disclosures. |
@@ -124,11 +126,12 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 </details>
 
 <details open>
-<summary><strong>Policy Testing (14)</strong></summary>
+<summary><strong>Policy Testing (15)</strong></summary>
 
 | Agent | Cadence | What it does |
 | --- | --- | --- |
 | [Admin workflow on-time completion report](https://www.greenboard.com/agents/admin-workflow-on-time-completion-report) ([source](agents/admin-workflow-on-time-completion-report.md)) | Quarterly | Audits completed and still-open admin and compliance workflow tasks from the past 90 days against their due dates, excluding cancelled or test items. Flags late completions, overdue tasks, and bottlenecks by assignee and workflow type, and compiles a per-assignee on-time completion scorecard. |
+| [Annual compliance review report](https://www.greenboard.com/agents/annual-compliance-review-206-4-7) ([source](agents/annual-compliance-review-206-4-7.md)) | Annually | Synthesizes 12 months of compliance testing logs, exceptions, complaints, business changes, and regulatory updates into a written annual compliance review draft aligned to SEC Rule 206(4)-7 and FINRA Rules 3120/3130. Flags untested policy areas, repeat exceptions, and missing evidence, and drafts a remediation roadmap for CCO review. |
 | [Board and Compliance Committee pack](https://www.greenboard.com/agents/board-compliance-committee-pack) ([source](agents/board-compliance-committee-pack.md)) | Monthly or quarterly | Aggregates compliance KPIs over the past 90 days across communications surveillance, attestations, marketing review, personal trading, complaints, workflows, and vendor risk. Highlights material risk trends, overdue items, and unresolved exceptions in an archive-ready Board and Compliance Committee briefing pack. |
 | [Compliance FAQ builder](https://www.greenboard.com/agents/compliance-faq-builder) ([source](agents/compliance-faq-builder.md)) | On request | Clusters recurring employee compliance questions from archived emails and chats over the past 90 days and cross-checks each topic against the firm’s written policies. Flags policy ambiguities instead of guessing, and drafts plain-language Q&A entries with do/don’t examples and exact policy citations for CCO approval. |
 | [Compliance manual to system settings sync](https://www.greenboard.com/agents/manual-to-settings-sync) ([source](agents/manual-to-settings-sync.md)) | On event | Extracts testable thresholds and rules from the firm’s compliance manual—covering gifts, political contributions, trading blackouts, holding periods, attestations, and prohibited communications—and checks them against active compliance policies, forms, and workflows. Flags mismatches or gaps and drafts cited updates. |
@@ -146,11 +149,13 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 </details>
 
 <details open>
-<summary><strong>Vendor Risk (4)</strong></summary>
+<summary><strong>Vendor Risk (6)</strong></summary>
 
 | Agent | Cadence | What it does |
 | --- | --- | --- |
+| [Reg S-P vendor breach-notice audit](https://www.greenboard.com/agents/reg-s-p-vendor-notice-audit) ([source](agents/reg-s-p-vendor-notice-audit.md)) | On demand | Audits service-provider agreements, DPAs, and security exhibits against amended SEC Regulation S-P oversight rules and the 72-hour breach-notification standard. Flags missing, vague, or delayed notice clauses, sub-processor gaps, and weak safeguard or disposal terms, and drafts redlines or compensating oversight steps for legal review. |
 | [SOC 2 and vendor reassessment watcher](https://www.greenboard.com/agents/soc-2-and-vendor-reassessment-watcher) ([source](agents/soc-2-and-vendor-reassessment-watcher.md)) | Monthly | Audits the vendor inventory for expiring SOC 2 or ISO 27001 coverage periods, upcoming or overdue annual reassessments, and missing or deactivated internal owners. Drafts renewal tasks and vendor outreach messages requesting updated audit reports and bridge letters for compliance approval. |
+| [Vendor AI governance and data review](https://www.greenboard.com/agents/vendor-ai-governance-review) ([source](agents/vendor-ai-governance-review.md)) | Per vendor | Audits a vendor’s AI terms, DPA, privacy policy, security docs, and sub-processor list for model-training opt-outs, data retention, LLM routing, Reg S-P flow-down, and recordkeeping impact. Flags silent training rights, plan-tier traps, and unarchived AI outputs, and drafts vendor questions and usage guardrails for approval. |
 | [Vendor diligence questionnaire review](https://www.greenboard.com/agents/vendor-diligence-review) ([source](agents/vendor-diligence-review.md)) | Per vendor | Reviews a vendor’s due diligence questionnaire, SOC 2 report, and security policies against firm diligence standards and Regulation S-P requirements. Flags DDQ-to-SOC-2 contradictions, audit exceptions, and required customer controls, suggests a risk tier, and drafts vendor follow-up questions. |
 | [Vendor inventory gaps](https://www.greenboard.com/agents/vendor-inventory-gaps) ([source](agents/vendor-inventory-gaps.md)) | Quarterly | Cross-checks contracts, policies, and annual review documents in the compliance library against the official vendor inventory, normalizing corporate aliases and product names. Flags unregistered active third parties with inferred service and data-access details and drafts vendor onboarding records for review. |
 | [Vendor public events report](https://www.greenboard.com/agents/vendor-public-events-report) ([source](agents/vendor-public-events-report.md)) | Weekly | Scans public news, regulatory actions, court filings, and breach disclosures over the past 7 days for the firm’s critical vendors across security, legal, ownership, outage, leadership, and financial-distress risks while filtering out name collisions. Ranks material events by vendor tier and drafts reassessment tasks. |
