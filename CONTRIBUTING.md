@@ -42,6 +42,6 @@ Every agent lives at `agents/<slug>.md`, where `<slug>` is lowercase words joine
 After adding or editing any agent file, regenerate `catalog.json` and run validation before opening a pull request:
 
 ```bash
-npm run build:catalog
-npm run validate
+cargo run -- build-catalog
+cargo run -- validate
 ```

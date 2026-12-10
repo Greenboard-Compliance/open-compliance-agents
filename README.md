@@ -124,9 +124,9 @@ Every file in [`agents/`](agents) contains a self-contained, portable prompt und
 
 - `agents/<slug>.md` — One Markdown file per agent (YAML frontmatter + structured overview + portable prompt + FAQs)
 - `catalog.json` — Generated machine-readable catalog of all agents, categories, cadences, and portable prompts
-- `scripts/schema.mjs` — Shared schema constants and Markdown parser
-- `scripts/build-catalog.mjs` — Catalog generator (`npm run build:catalog`)
-- `scripts/validate.mjs` — Contract and catalog validator (`npm run validate`)
+- `src/schema.rs` — Shared schema constants and Markdown parser
+- `src/catalog.rs` — Catalog generator (`cargo run -- build-catalog`)
+- `src/validate.rs` — Contract and catalog validator (`cargo run -- validate`)
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — File specification and prompt rules
 
 ## License
