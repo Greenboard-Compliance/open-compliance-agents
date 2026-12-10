@@ -16,7 +16,7 @@ An open-source library of **70 AI compliance agents** across **7 compliance cate
 [![Categories](https://img.shields.io/badge/Categories-7-00a87e)](#agent-catalog)
 [![License](https://img.shields.io/badge/License-MIT-00a87e)](LICENSE)
 
-[Browse Agent Library](https://www.greenboard.com/agents) &middot; [GoAgents](https://www.greenboard.com/greenboardgo#go-agents) &middot; [Agents 101](https://www.greenboard.com/agents/agents-101) &middot; [Contributing](CONTRIBUTING.md)
+[Browse Agent Library](https://www.greenboard.com/agents) &middot; [GoAgents](https://www.greenboard.com/greenboardgo#go-agents) &middot; [Agents 101](https://www.greenboard.com/agents/agents-101)
 
 </div>
 
