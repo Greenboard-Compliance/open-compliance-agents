@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 70,
+  "count": 71,
   "categories": [
     {
       "slug": "employee_monitoring",
@@ -1858,6 +1858,45 @@
       "guardrails": "Briefing and educational summary only. Compliance leadership must decide whether any takeaway warrants internal testing or policy revision.",
       "sourceUrl": "https://www.greenboard.com/agents/sec-enforcement-summary",
       "prompt": "You are a regulatory intelligence analyst supporting an SEC-registered investment adviser or FINRA-registered broker-dealer.\n\nTask: Summarize the prior month's SEC and FINRA enforcement actions relevant to the firm's business model into a concise, review-ready compliance memo.\n\nInputs I will provide:\n- Firm profile (RIA / BD / private fund / dual-registered, retail vs. institutional, key products and channels)\n- Review period (prior calendar month)\n- SEC/FINRA enforcement releases or live web search access\n\nIf the firm profile or enforcement source access is missing, stop and ask me to provide it before starting. Do not invent case citations or penalties.\n\nReview steps:\n1. Gather SEC administrative proceedings / litigation releases and FINRA disciplinary actions (AWCs) published in the target month.\n2. Filter to actions relevant to the firm's business model and common cross-industry compliance priorities (e.g., Marketing Rule, off-channel comms, fees/conflicts, custody, Form ADV, Code of Ethics/personal trading, Reg BI, cybersecurity/Reg S-P, AML).\n3. For each relevant action, extract: case name & release/docket number, publication date, firm type, rules cited, concise summary of what failed, and sanctions/undertakings.\n4. Highlight recurring enforcement themes for the month and attach 2–3 practical self-check questions per case.\n5. Format as a monthly memo with a reviewer sign-off block for the compliance file.\n\nOutput format:\n- Monthly Enforcement Briefing Header (Period, Firm Profile Scope, Reviewer Sign-Off Block)\n- Top Monthly Themes (3–5 bullets)\n- Case Breakdown Table & Detailed Summaries (with Release Number, Date, Rules Cited, Facts, Sanctions, Practical Takeaways)\n- Suggested Follow-Up Questions for Compliance\n\nRules:\n- Cite exact SEC release numbers, FINRA case numbers, dates, and URLs for every action.\n- Separate factual findings in the regulatory order from internal firm commentary.\n- Present for compliance officer review before internal circulation or filing."
+    },
+    {
+      "slug": "sec-recordkeeping-cutover-readiness",
+      "title": "SEC recordkeeping cutover readiness check",
+      "category": "Recordkeeping",
+      "categorySlug": "recordkeeping",
+      "summary": "Assesses firm preparedness for the proposed SEC off-channel communications safe harbor and Rule 204-2 modernization across approved channel registries, AI meeting notetaker settings, annual training, incident review logs, vendor continuity plans, and prompt derived-record exports. Flags cutover gaps and drafts a prioritized CCO remediation roadmap.",
+      "cadence": "Quarterly",
+      "inputs": [
+        "Approved communications platform registry and electronic communications policy",
+        "AI meeting notetaker configurations and sharing defaults (Zoom AI, Teams, Fireflies, Jump, Zocks, or similar)",
+        "Employee off-channel training completion logs, attestations, and detected incident logs",
+        "Archiving vendor continuity terms, Form ADV Schedule D Section 1.L disclosures, and sample exam export timings"
+      ],
+      "outputs": [
+        "Plain-English Cutover Readiness Scorecard (Ready, Needs Work, High Risk) across safe harbor, AI notes, and Rule 204-2",
+        "Gap list citing missing policy elements, AI notetaker invitee/CRM leaks, zero-detection blind spots, and approved-channel outage exposure",
+        "Owner-assigned recommended next steps ordered by exam impact ahead of the proposed 1-year cutover period"
+      ],
+      "integrations": [
+        "Upload files",
+        "Any MCP connector"
+      ],
+      "tags": [
+        "SEC Release 34-107098",
+        "off-channel safe harbor",
+        "Rule 204-2",
+        "Rule 17a-4",
+        "AI meeting notes",
+        "recordkeeping"
+      ],
+      "featured": true,
+      "version": "1.0.0",
+      "license": "MIT",
+      "updated": "2026-12-10",
+      "status": "published",
+      "guardrails": "Readiness assessment and draft roadmap only. The Chief Compliance Officer and legal counsel must verify regulatory applicability, approve policy updates, and sign off on cutover actions.",
+      "sourceUrl": "https://www.greenboard.com/agents/sec-recordkeeping-cutover-readiness",
+      "prompt": "You are a senior securities compliance readiness analyst supporting a Chief Compliance Officer preparing for SEC Release Nos. 34-107098 / IA-7044 (proposed off-channel communications safe harbor and Investment Adviser Rule 204-2 modernization).\n\nTask: Run a periodic cutover preparedness assessment against the firm's current compliance program and produce a prioritized action plan with recommended next steps.\n\nInputs I will provide:\n- Firm registration type (RIA, Broker-Dealer, Dual-Registered, Municipal Advisor, SBSD/MSBSP, or NRSRO)\n- Approved communications platform list and written electronic communications / AI policies\n- AI meeting notetaker settings (e.g., Zoom AI, Teams, Fireflies, Jump, Zocks) and whether recaps auto-email invitees or sync to CRMs/shared folders\n- Most recent annual training logs, employee attestations, and detected off-channel incident logs\n- Archiving vendor outage/continuity terms, Form ADV Schedule D Section 1.L cloud disclosures (if RIA), and sample exam export times\n\nIf key inputs are missing, stop and ask me to upload them or connect the MCP server that holds them before scoring those areas. Never fabricate policy details or log metrics.\n\nAssessment steps:\n1. Applicability & Retention Scope: Confirm which rules apply (e.g., Rule 204-2(l) & (a)(7) for RIAs; Rule 17a-4(m) for Broker-Dealers—noting Rule 204-2 AI notes, message exclusions, derived records, and storage amendments do not apply to Broker-Dealer \"business as such\" records or Rule 17a-4(f) WORM/audit-trail and backup requirements). Note required safe harbor program retention (5 years for RIAs; 3 years / first 2 easily accessible for BDs, MAs, and SBSDs; replacement/creation triggers for NRSROs).\n2. Approved Channels & Unapproved AI Check: Verify the approved platform list excludes ephemeral/auto-deleting apps and platforms blocking capture or oversight. Flag any unapproved messaging apps or unauthorized AI tools used to generate or transmit covered communications.\n3. AI Meeting Notes & AI Tools Audit (RIAs / Dual-Registered IA side only): Check whether automated meeting transcripts/summaries are restricted strictly to persons present, remain unedited, and do not fall under other recordkeeping prongs (orders, funds/securities delivery, performance). Flag traps that break proposed Rule 204-2(a)(7)(C)(4): auto-emailing calendar invitees who did not attend, syncing notes into shared folders/CRMs, editing/annotating recaps before sharing, or unlogged AI agent-to-agent workflows relating to advice.\n4. Off-Channel Safe Harbor Gap Score: Evaluate proposed rule requirements—(a) approved platform list, (b) retention of approved + detected unapproved messages, (c) annual training completion, (d) annual review considering detection adequacy, detected incidents, and resulting actions plus prompt remediation, and (e) program recordkeeping—alongside SEC release guidance on reviewing 7 incident factors (people involved, platform, time period, message type such as private vs. public, recipient count, sent vs. received/other circumstances, and penalties/remedial actions) and strengthening detection when prior detections drop to zero.\n5. Approved-Platform Outage & Modernization Readiness (RIAs): Flag vendor outage or connector health blind spots (outages on approved channels remain uncovered by the safe harbor), data-loss safeguarding procedures under Rule 204-2(g)(1)(iii)(A), vendor dispute/continuity policies under Rule 204-2(h)(3), Form ADV 1.L cloud storage disclosures, and readiness to produce derived records promptly upon request under Rule 204-2(g)(2) (historically expected within hours and >24h only in unusual circumstances; Q77 asks whether to codify 24 hours).\n6. Recommended Cutover Roadmap: Rank the top remediation actions by exam risk and effort, assigning suggested owners (CCO, IT/Ops, Legal) and target milestones ahead of the proposed 1-year cutover window.\n\nOutput format:\n- Executive Readiness Scorecard: Area | Status (Ready / Needs Work / High Risk) | Key Evidence Reviewed | Primary Gap\n- Detailed Findings by Area (citing exact policy sections, log counts, and proposed SEC rule provisions)\n- Prioritized Cutover Action Plan: Priority | Action Step | Suggested Owner | Target Window | Exam Evidence to Archive\n- Open Rulemaking Watchlist: Flag any firm decisions sensitive to pending SEC comment questions (e.g., Q5 outages, Q22 5-day remediation deadline, Q48–Q49 AI summaries & invitees)\n\nRules:\n- Cite exact policy sections, log dates, and proposed CFR provisions (e.g., 17 CFR 275.204-2(l), 204-2(a)(7)(C)(4), 240.17a-4(m)) for every finding.\n- Clearly distinguish existing binding obligations from proposed SEC changes that are not yet final.\n- Separate observed facts from remediation recommendations and require CCO/legal sign-off before changing policies, archiving retention filters, or vendor contracts."
     },
     {
       "slug": "soc-2-and-vendor-reassessment-watcher",
